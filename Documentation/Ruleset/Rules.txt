@@ -1,0 +1,244 @@
++~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~+
+Rules
++~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~+
+
+
+
+
+
+
+
+
+Dice Used and Notation:
+
+XdX+X
+XdX*X
+
+
+Lengths
+
+1 Inch = 1 Pace
+2 Meters = 1 Pace
+1 Mile = 1000 Paces
+5 Miles = 1 League
+
+
+
+
+Turn Sequence
+
+Each player take a turn in rotation.
+The player during their turn is considered the Active Player.
+
+Each turn has 6 Phases:
+
+1st Movement Phase
+Active Player moves their Regiments.
+
+Shooting Phase
+Active Player shoots with able Regiments.
+
+Combat Phase
+All Players with Regiments in base contact may engage in combat.
+
+2nd Movement Phase
+Active Player may move any of their Regiments again,
+that did not fight in the Combat Phase.
+Regiments may not move closer than 4in. to enemy Regiments.
+
+Magic Phase
+Active Player may cast and implement spells
+
+Rout Phase
+All Players whose Regiments are routing or pursuing will be moved.
+All Players may use dice to rally their Regiments.
+
+
+
+
+
+
+
+
+
+
+
+
+Hatred - REMOVED Rules
+Flavor only.
+
+Units with Fear must
+roll before Shooting or Charging the unit it fears.
+1d6:
+1 - May not attack. Spend 1 turn retreating.
+2-3 - May fire but not fight
+4-6 - May act normally.
+
+
+
+
+
+
+
+
+
+
+
+
+
+You cannot mix Battlions of Good and Evil into the same Army.
+
+
+
+
+
+
+
+
++=======================================================================================+
+NAME - Points:XX;
++=======================================================================================+
+DESCRIPTION
++---------------------------------------------------------------------------------------+
+Wounds:XX/XX; Move:XX; Initiative:XX; Attacks:XX; 
++---------------------------------------------------------------------------------------+
+Weapon Skill:XX; Bow Skill:XX; Strength:XX; Toughness:XX; Armor:XXX; Points:XX;
++---------------------------------------------------------------------------------------+
+BASIC WEAPON, EQUIPMENT, 
++---------------------------------------------------------------------------------------+
+SPECIAL ABILITIES
++---------------------------------------------------------------------------------------+
+
+
+
++=======================================================================================+
+NAME
++=======================================================================================+
+DESCRIPTION
++---------------------------------------------------------------------------------------+
+Wounds:XX/XX; Move:XX; Armored Move:XX; Initiative:XX; 
++---------------------------------------------------------------------------------------+
+Attacks:XX; Weapon Skill:XX; Bow Skill:XX; Strength:XX; Toughness:XX;
++---------------------------------------------------------------------------------------+
+SPECIAL ABILITIES
++---------------------------------------------------------------------------------------+
+
+
+
+
+
+
++=======================================================================================+
+Arab Warrior - Points:06; Rare:00;
++=======================================================================================+
+Wounds:01/01; Move:04; Initiative:03; 
++---------------------------------------------------------------------------------------+
+Attacks:01; Weapon Skill:03; Bow Skill:03; Strength:02; Toughness:B; Armor:Yes;
++---------------------------------------------------------------------------------------+
+Sword;
++---------------------------------------------------------------------------------------+
+
+
+
+
+
+
+
+
+Monsters and Large Creatures 
+may be organized without Officers, Standard Bearers, or Musicians.
+
+
+
+Every Regiment must have a Leader Individual. Leader Individuals are not removed
+until all other Individuals in the Regiment have been removed or is Challenged
+and slain by another Leader.
+
+Leaders have a LeaderShip Factor.
+The higher the Leadership the better commander they are.
+Leadership of 3 or may may add a modifier when saving against Fear and Terror:
+
+Leadership Save Modifier vs Fear and Terror
+3 or more: +1
+4 or more: +2
+5 or more: +3
+
+
+
+
++=======================================================================================+
+Leadership Save Modifier vs Fear and Terror Table
++=======================================================================================+
+Leadership | Save Modifier
+3          | +1
+4          | +2
+5          | +3
+6          | +4
++---------------------------------------------------------------------------------------+
+
+Leaders with 3 or more Leadership can try to stop Regiments reacting to a Hated Regiment.
+Roll a 1d6, on a roll of 6 then the Regiment ignores the effects of Hatred for that turn.
+Add 1 for each point of Leadership above 3
+
+Add 1 Dice when testing Morale if Leadership is 3 or more.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+REMOVED:
+
+
+Challenging leaders
+Don't allow challenging leaders
+This would result in very bad results which isn't the point of the game,
+its not 1v1 dnd
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

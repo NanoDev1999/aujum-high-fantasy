@@ -1,0 +1,154 @@
+
+
+
+
+
+
+
+
+
+
+TODO:
+Small text display in settings options dropdown.
+
+
+
+Next:
+
+We want to add to the Solo Campaign Menus.
+
+When the player selects the New Solo Campaign Option, it should not hide the SoloCampaignButtonsVBoxContainer
+
+it should come up with a title and three buttons
+
+The title should be
+
+"Start New Solo Campaign"
+
+The three buttons should be labeled:
+
+"Forces of Good Campaign"
+and
+"Forces of Evil Campaign"
+and
+"Forces of Independence Campaign"
+
+
+
+
+
+Next:
+
+Unit Selection
+
+
+
+Unit Actions List
+
+Unit Stat List
+
+Unit Ability List
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+How To:
+Terrain3D Textures:
+Go to polyhaven, get your textures,   
+https://ambientcg.com/
+
+
+select the options:
+
+Always select PNG and 1K
+
+Diffuse         This is your albedo (the color map).
+Displacement    This is your height map.
+Normal (GL)     Godot and Terrain3D use OpenGL normals.
+Rough           Roughness map.
+AO              Optional, but it's free to include. The packer bakes it into the normal file.
+
+In the Terrain 3D Menu, go to Pack Textures
+
+Load the Albedo Texture (Diffuse or Color)
+Load the Height Texture (Displacement)
+Load the Normal Texture (Normal)
+Load the Roughness Texture (Rough)
+Load the AO Texture (AO)
+
+Enable Orthogonalise normals only if you see a reflecti ve checkerboard pattern when using detiling.
+
+Click pack textures as save 2 pngs in project,
+Create a folder within the Assets folder where you have the textures saved,
+this represents the packed texts
+
+Click Reimport on each file. Do this for every packed file, and keep the settings identical across all albedo files and across all normal files. You can double-click a file to check the format and size in the Inspector.
+
+
+
+
+
+
+
+How to Rig:
+Blender
+Make sure the model is in the front
+Export to glb, make sure in the data, apply modifiers
+Export -> Data -> Mesh -> Apply Modifiers
+Then take it to 
+
+
+Using https://uthana.com/
+I uploaded the rigged model,
+put in my animations,
+then saved them with everything included.
+Then to import them into Godot,
+I named them correctly and put them in the Model's Animation folder (created)
+For each .glb file, select them then in the Import tab, make sure its set to Import As Animation Library,
+then click Reimport
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,122 @@
+[gd_scene format=3 uid="uid://co7hr2kkhruvv"]
+
+[ext_resource type="Script" uid="uid://bco4jfj2w1gvv" path="res://Scenes/OptionsMenuScene/OptionsMenuScript.cs" id="1_options"]
+
+[node name="OptionsMenuScene" type="Control" unique_id=584332997]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1220.0
+offset_bottom = -380.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_options")
+
+[node name="OptionsBoxContainer" type="VBoxContainer" parent="." unique_id=1730730785]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="ResolutionsHBoxContainer" type="HBoxContainer" parent="OptionsBoxContainer" unique_id=368579683]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="ResolutionsRichTextLabel" type="RichTextLabel" parent="OptionsBoxContainer/ResolutionsHBoxContainer" unique_id=1774486657]
+custom_minimum_size = Vector2(450, 0)
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 32
+theme_override_font_sizes/bold_font_size = 32
+theme_override_font_sizes/bold_italics_font_size = 32
+theme_override_font_sizes/italics_font_size = 32
+theme_override_font_sizes/mono_font_size = 32
+text = "Window Resolution:"
+fit_content = true
+scroll_active = false
+autowrap_mode = 0
+
+[node name="ResolutionsOptionButton" type="OptionButton" parent="OptionsBoxContainer/ResolutionsHBoxContainer" unique_id=1107053375]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_font_sizes/font_size = 35
+item_count = 3
+popup/item_0/text = "1280x720"
+popup/item_0/id = 0
+popup/item_1/text = "1920x1080"
+popup/item_1/id = 1
+popup/item_2/text = "2560x1440"
+popup/item_2/id = 2
+
+[node name="WindowedModeHBoxContainer" type="HBoxContainer" parent="OptionsBoxContainer" unique_id=1208743099]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="WindowedModeRichTextLabel" type="RichTextLabel" parent="OptionsBoxContainer/WindowedModeHBoxContainer" unique_id=99982315]
+custom_minimum_size = Vector2(450, 0)
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 32
+theme_override_font_sizes/bold_font_size = 32
+theme_override_font_sizes/bold_italics_font_size = 32
+theme_override_font_sizes/italics_font_size = 32
+theme_override_font_sizes/mono_font_size = 32
+text = "Windowed Mode:"
+fit_content = true
+scroll_active = false
+autowrap_mode = 0
+
+[node name="WindowedModeOptionButton" type="CheckBox" parent="OptionsBoxContainer/WindowedModeHBoxContainer" unique_id=985188447]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_font_sizes/font_size = 35
+button_pressed = true
+
+[node name="BorderlessModeHBoxContainer" type="HBoxContainer" parent="OptionsBoxContainer" unique_id=395989523]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="BorderlessModeRichTextLabel" type="RichTextLabel" parent="OptionsBoxContainer/BorderlessModeHBoxContainer" unique_id=193487264]
+custom_minimum_size = Vector2(450, 0)
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 32
+theme_override_font_sizes/bold_font_size = 32
+theme_override_font_sizes/bold_italics_font_size = 32
+theme_override_font_sizes/italics_font_size = 32
+theme_override_font_sizes/mono_font_size = 32
+text = "Borderless Mode:"
+fit_content = true
+scroll_active = false
+autowrap_mode = 0
+
+[node name="BorderlessModeOptionButton" type="CheckBox" parent="OptionsBoxContainer/BorderlessModeHBoxContainer" unique_id=991886249]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_font_sizes/font_size = 35
+
+[node name="BottomSpacerControl" type="Control" parent="OptionsBoxContainer" unique_id=1664512375]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="OptionsActionHBoxContainer" type="HBoxContainer" parent="OptionsBoxContainer" unique_id=652530183]
+layout_mode = 2
+size_flags_horizontal = 8
+theme_override_constants/separation = 20
+
+[node name="SaveOptionsButton" type="Button" parent="OptionsBoxContainer/OptionsActionHBoxContainer" unique_id=49029892]
+custom_minimum_size = Vector2(180, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "Save"
+
+[node name="CancelOptionsButton" type="Button" parent="OptionsBoxContainer/OptionsActionHBoxContainer" unique_id=962308163]
+custom_minimum_size = Vector2(180, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "Cancel"
+

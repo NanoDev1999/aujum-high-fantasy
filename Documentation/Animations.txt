@@ -1,0 +1,33 @@
+
+
+
+List of Animations:
+    Idling - A person idling by looking around a little, but not moving much.
+    Walking
+    Running
+    Going Prone
+    Crawling
+    Jumping
+    Charging
+    Melee Attacking
+    Ranged Attacking - A person swinging their tennis racket in their right hand with an overhand swing.
+    Casting
+    Blocking
+    Hurting - A person hurting from being hit by an attack.
+    Dying - A person dying and collapsing to the ground.
+    Interacting - A person interacting with an object by using their left hand on a keyboard.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,846 @@
++~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~+
+Races
++~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~+
+
+
+Races are types of races and their descriptions.
+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Men
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Independent
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Man
++=======================================================================================+
+Wounds:01/01; Move:04; Armored Move:03; Initiative:03; 
++---------------------------------------------------------------------------------------+
+Attacks:01; Weapon Skill:03; Bow Skill:03; Strength:02; Toughness:B;
++---------------------------------------------------------------------------------------+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Elves
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Good
++---------------------------------------------------------------------------------------+
+Humanoid creatures of lofty aspect and handsome appearance who prefer to live in
+the proximity of trees and are expert Woodsmen.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Sea Elf
++=======================================================================================+
+Wounds:01/01; Move:05; Armored Move:04; Initiative:06; 
++---------------------------------------------------------------------------------------+
+Attacks:01; Weapon Skill:04; Bow Skill:04; Strength:02; Toughness:B;
++---------------------------------------------------------------------------------------+
+Night Vision: 30in.
+Moves through Woods at normal Speed.
+Unaffected by Fear or Terror.
+Cause Fear in Regiments of Goblins less than twice their own Regiment Number.
+Elves Hate Goblins, Orcs, and Night Elves.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+High Elf
++=======================================================================================+
+Wounds:01/01; Move:05; Armored Move:04; Initiative:06; 
++---------------------------------------------------------------------------------------+
+Attacks:01; Weapon Skill:04; Bow Skill:04; Strength:02; Toughness:B;
++---------------------------------------------------------------------------------------+
+Night Vision: 30in.
+Moves through Woods at normal Speed.
+Unaffected by Fear or Terror.
+Cause Fear in Regiments of Goblins less than twice their own Regiment Number.
+Elves Hate Goblins, Orcs, and Night Elves.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Wood Elf
++=======================================================================================+
+Wounds:01/01; Move:05; Armored Move:04; Initiative:06; 
++---------------------------------------------------------------------------------------+
+Attacks:01; Weapon Skill:04; Bow Skill:05; Strength:02; Toughness:B;
++---------------------------------------------------------------------------------------+
+Night Vision: 30in.
+Moves through Woods at normal Speed.
+Unaffected by Fear or Terror.
+Cause Fear in Regiments of Goblins less than twice their own Regiment Number.
+Elves Hate Goblins, Orcs, and Night Elves.
++---------------------------------------------------------------------------------------+
+
+
+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Night Elves
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
+Humanoid creatures of lofty aspect and handsome appearance who prefer to live in
+the proximity of trees and are expert Woodsmen.
+Perverted and evil, they despise and hate other elves.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Night Elf
++=======================================================================================+
+Wounds:01/01; Move:05; Armored Move:04; Initiative:05; 
++---------------------------------------------------------------------------------------+
+Attacks:01; Weapon Skill:04; Bow Skill:04; Strength:02; Toughness:B;
++---------------------------------------------------------------------------------------+
+Night Vision: 30in.
+Moves through Woods at normal Speed.
+Unaffected by Fear or Terror.
+Night Elves Hate Other Elves.
++---------------------------------------------------------------------------------------+
+
+
+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Halflings
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Good
++---------------------------------------------------------------------------------------+
+Small but hard, valiant, and good natured humanoid folk. 
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Halfling
++=======================================================================================+
+Wounds:01/01; Move:03; Armored Move:02; Initiative:05; 
++---------------------------------------------------------------------------------------+
+Attacks:01; Weapon Skill:02; Bow Skill:04; Strength:01; Toughness:A;
++---------------------------------------------------------------------------------------+
+
+
+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Dwarves
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Good
++---------------------------------------------------------------------------------------+
+Short, stout Humanoids who live in underground towns,
+often cut deep into the sides of mountains.
+They hate Goblins and Orcs on account of the Goblin Wars fought long ago between
+the races.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Dwarf
++=======================================================================================+
+Wounds:01/01; Move:04; Armored Move:04; Initiative:02; 
++---------------------------------------------------------------------------------------+
+Attacks:01; Weapon Skill:04; Bow Skill:03; Strength:02; Toughness:C;
++---------------------------------------------------------------------------------------+
+
+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Goblins
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
+Goblins are evil, black hearted and mean creatures who delight in needless slaughter
+and torture.
+They live for the most part underground caverns and caves.
+Sunlight pains them so much that it is avoided unless dire necessity drives them
+from their holes.
+Goblins Hate Dwarves
+Goblins Fear Elven Regiments of more than twice their own Regiment's number.
+The different types of goblins commonly clash with each other when
+there is no other race to target.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Goblin
++=======================================================================================+
+Wounds:01/01; Move:04; Armored Move:03; Initiative:03; 
++---------------------------------------------------------------------------------------+
+Attacks:01; Weapon Skill:03; Bow Skill:02; Strength:02; Toughness:B;
++---------------------------------------------------------------------------------------+
+Night Vision 20in.
+Deduce 1 from Morale Dice when testing while exposed to Daylight.
+Hates Dwarves
+Fear Elven Regiments of more than twice their own Regiment's number.
+Goblins prefer to ride Giant Boars.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Lesser Goblin
++=======================================================================================+
+Wounds:01/01; Move:03; Armored Move:02; Initiative:03; 
++---------------------------------------------------------------------------------------+
+Attacks:01; Weapon Skill:02; Bow Skill:02; Strength:01; Toughness:A;
++---------------------------------------------------------------------------------------+
+Night Vision 20in.
+Deduce 1 from Morale Dice when testing while exposed to Daylight.
+Hates Dwarves
+Fear Elven Regiments of more than twice their own Regiment's number.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Great Goblin
++=======================================================================================+
+Wounds:01/01; Move:04; Armored Move:03; Initiative:03; 
++---------------------------------------------------------------------------------------+
+Attacks:01; Weapon Skill:03; Bow Skill:03; Strength:02; Toughness:B;
++---------------------------------------------------------------------------------------+
+Night Vision 20in.
+Deduce 1 from Morale Dice when testing while exposed to Daylight.
+Hates Dwarves
+Fear Elven Regiments of more than twice their own Regiment's number.
+Great Goblins prefer to ride Giant Boars.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Night Goblin
++=======================================================================================+
+Wounds:01/01; Move:04; Armored Move:03; Initiative:02; 
++---------------------------------------------------------------------------------------+
+Attacks:01; Weapon Skill:02; Bow Skill:03; Strength:02; Toughness:B;
++---------------------------------------------------------------------------------------+
+Night Vision 25in.
+Deduce 1 from Morale Dice when testing while exposed to Daylight.
+Hates Dwarves
+Fear Elven Regiments of more than twice their own Regiment's number.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Red Goblin
++=======================================================================================+
+Wounds:01/01; Move:04; Armored Move:03; Initiative:02; 
++---------------------------------------------------------------------------------------+
+Attacks:01; Weapon Skill:03; Bow Skill:03; Strength:02; Toughness:B;
++---------------------------------------------------------------------------------------+
+Night Vision 20in.
+Deduce 1 from Morale Dice when testing while exposed to Daylight.
+Hates Dwarves
+Fear Elven Regiments of more than twice their own Regiment's number.
+Red Goblins prefer to ride Giant Wolves
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Lesser Night Goblin
++=======================================================================================+
+Wounds:01/01; Move:04; Armored Move:03; Initiative:04; 
++---------------------------------------------------------------------------------------+
+Attacks:01; Weapon Skill:02; Bow Skill:03; Strength:01; Toughness:A;
++---------------------------------------------------------------------------------------+
+Night Vision 25in.
+Deduce 1 from Morale Dice when testing while exposed to Daylight.
+Hates Dwarves
+Fear Elven Regiments of more than twice their own Regiment's number.
++---------------------------------------------------------------------------------------+
+
+
+
+
+
+
+
+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Orcs
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
+Orcs are largish and aggressive monsters. 
+They are related to goblins, but less afraid of sunlight.
+They tend to live underground, often with Goblins who they bully mercilessly.
+They capture wyverns young and rear them for mounts.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Orc
++=======================================================================================+
+Wounds:01/01; Move:04; Armored Move:03; Initiative:02; 
++---------------------------------------------------------------------------------------+
+Attacks:01; Weapon Skill:03; Bow Skill:03; Strength:02; Toughness:C;
++---------------------------------------------------------------------------------------+
+Night Vision 10in.
+Prefer to ride Wyverns.
++---------------------------------------------------------------------------------------+
+
+
++=======================================================================================+
+Wyvern
++=======================================================================================+
+Wounds:03/03; Move:10; Armored Move:10; Initiative:01; 
++---------------------------------------------------------------------------------------+
+Attacks:02; Weapon Skill:02; Bow Skill:00; Strength:04; Toughness:E;
++---------------------------------------------------------------------------------------+
+Night Vision 10in.
+Prefer to ride Wyverns.
++---------------------------------------------------------------------------------------+
+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Hobgoblins
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
+Larger cousins of the smaller type of Goblin, fiercer and more aggressive.
+They Hate Elves, Dwarves, and Men.
+They often find themselves in a Frenzy.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Hobgoblin
++=======================================================================================+
+Wounds:01/01; Move:04; Armored Move:05; Initiative:03; 
++---------------------------------------------------------------------------------------+
+Attacks:01; Weapon Skill:03; Bow Skill:02; Strength:02; Toughness:C;
++---------------------------------------------------------------------------------------+
+Hate Elves
+Hate Dwarves
+Hate Men
+Subject to Frenzy
++---------------------------------------------------------------------------------------+
+
+
+
+
+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Lizardmen
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
+Reptilian, tribal creatures, laconic and cunning, and a bit intelligent.
+Live in darker and deeper regions of natural caverns and caves
+They emerge usually to bully Orcs and Goblins into submission in surrounding areas,
+but will often Raid, take captives for food, and target any race at all.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Lizardman
++=======================================================================================+
+Wounds:01/01; Move:04; Armored Move:04; Initiative:01; 
++---------------------------------------------------------------------------------------+
+Attacks:02; Weapon Skill:03; Bow Skill:03; Strength:02; Toughness:C;
++---------------------------------------------------------------------------------------+
+Night Vision 35in.
++---------------------------------------------------------------------------------------+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Menfish
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
+Strange synthesis of man and fish. Humanoid but scaley and able to live underwater
+and on land.
+Lives in both underwater caves of sea and freshwater,
+can easily adapt to either environment.
+They are independent and mount night attacks on the villages of Men, Elves,
+Goblins and others with indifference, 
+They fear fire and direct sunlight.
+Can easily move through water or boggy ground.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Manfish
++=======================================================================================+
+Wounds:01/01; Move:04; Armored Move:04; Initiative:02; 
++---------------------------------------------------------------------------------------+
+Attacks:01; Weapon Skill:03; Bow Skill:02; Strength:02; Toughness:B;
++---------------------------------------------------------------------------------------+
+Night Vision 30in.
+Fear Fire
+Fear Direct Sunlight
+Moves through Water or Boggy Ground at Normal Speed.
++---------------------------------------------------------------------------------------+
+
+
+
+
+
+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Giants
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
+Giants have immense stature, short on temper and intelligence.
++---------------------------------------------------------------------------------------+
+
+
++=======================================================================================+
+Mountain Giant
++=======================================================================================+
+Wounds:08/08; Move:08; Armored Move:08; Initiative:03; 
++---------------------------------------------------------------------------------------+
+Attacks:04; Weapon Skill:03; Bow Skill:03; Strength:05; Toughness:E;
++---------------------------------------------------------------------------------------+
+Causes Fear in Regiments of Men sized or smaller, except for Elves.
++---------------------------------------------------------------------------------------+
+
+
++=======================================================================================+
+Hill Giant
++=======================================================================================+
+Wounds:04/04; Move:06; Armored Move:06; Initiative:03; 
++---------------------------------------------------------------------------------------+
+Attacks:02; Weapon Skill:03; Bow Skill:03; Strength:04; Toughness:D;
++---------------------------------------------------------------------------------------+
+Causes Fear in Regiments of Men sized or smaller, except for Elves.
++---------------------------------------------------------------------------------------+
+
+
++=======================================================================================+
+Cyclopean Giant
++=======================================================================================+
+Especially large, fearsome, and evil Giants. Likely to have Chaotic Attributes.
++---------------------------------------------------------------------------------------+
+Wounds:04/04; Move:06; Armored Move:06; Initiative:02; 
++---------------------------------------------------------------------------------------+
+Attacks:02; Weapon Skill:03; Bow Skill:03; Strength:04; Toughness:D;
++---------------------------------------------------------------------------------------+
+Causes Fear in Regiments of Men sized or smaller, except for Elves.
++---------------------------------------------------------------------------------------+
+
+
++=======================================================================================+
+Westland Giant
++=======================================================================================+
+Wounds:06/06; Move:07; Armored Move:07; Initiative:02; 
++---------------------------------------------------------------------------------------+
+Attacks:04; Weapon Skill:03; Bow Skill:03; Strength:04; Toughness:E;
++---------------------------------------------------------------------------------------+
+Causes Fear in Regiments of Men sized or smaller, except for Elves.
+Prefer to ride Elephants into Battle.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Elephant
++=======================================================================================+
+Stamps on Small Creatures and flails enemies with its trunk.
++---------------------------------------------------------------------------------------+
+Wounds:05/05; Move:10; Armored Move:10; Initiative:01; 
++---------------------------------------------------------------------------------------+
+Attacks:02; Weapon Skill:03; Bow Skill:00; Strength:05; Toughness:F;
++---------------------------------------------------------------------------------------+
+Causes Terror in Regiments of Horsed Cavalry.
++---------------------------------------------------------------------------------------+
+
+
+
+
+
+
+
+
+
+
+
+
+
++=======================================================================================+
+Great Cyclops Giant
++=======================================================================================+
+Especially large, fearsome, and evil Giants. Likely to have Chaotic Attributes.
+Barbaric Giant who can use magic granted by Chaos.
+---------------------------------------------------------------------------------------+
+Wounds:08/08; Move:07; Armored Move:07; Initiative:04; 
++---------------------------------------------------------------------------------------+
+Attacks:04; Weapon Skill:03; Bow Skill:00; Strength:05; Toughness:E;
++---------------------------------------------------------------------------------------+
+Causes Fear in Regiments of Men sized or smaller, except for Elves.
+Magic Level 2, with 3 Battlefield Spells.
+May be subject to Frenzy.
++---------------------------------------------------------------------------------------+
+
+
++=======================================================================================+
+Storm Giant
++=======================================================================================+
+Wounds:06/06; Move:07; Armored Move:07; Initiative:05; 
++---------------------------------------------------------------------------------------+
+Attacks:04; Weapon Skill:03; Bow Skill:03; Strength:04; Toughness:D;
++---------------------------------------------------------------------------------------+
+Causes Fear in Regiments of Men sized or smaller, except for Elves.
+Semi-magical in nature as they are servants of natural forces.
+May have magical powers appropriate for Storms.
++---------------------------------------------------------------------------------------+
+
+
++=======================================================================================+
+Fire Giant
++=======================================================================================+
+Wounds:05/05; Move:09; Armored Move:09; Initiative:05; 
++---------------------------------------------------------------------------------------+
+Attacks:03; Weapon Skill:03; Bow Skill:03; Strength:05; Toughness:D;
++---------------------------------------------------------------------------------------+
+Causes Fear in Regiments of Men sized or smaller, except for Elves.
+Semi-magical in nature as they are servants of natural forces.
+May have magical powers appropriate for Fire.
++---------------------------------------------------------------------------------------+
+
+
++=======================================================================================+
+Frost Giant
++=======================================================================================+
+Wounds:06/06; Move:05; Armored Move:05; Initiative:04; 
++---------------------------------------------------------------------------------------+
+Attacks:03; Weapon Skill:03; Bow Skill:03; Strength:05; Toughness:D;
++---------------------------------------------------------------------------------------+
+Causes Fear in Regiments of Men sized or smaller, except for Elves.
+Semi-magical in nature as they are servants of natural forces.
+May have magical powers appropriate for Frost.
++---------------------------------------------------------------------------------------+
+
+
+
+
+
+
+
+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Trolls
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
+Trolls are large evil creatures, very stupid, ferocious and unhygenic.
+Can regenerate wounds.
+Have Chaotic Attributes, which causes abherrant Troll types.
++---------------------------------------------------------------------------------------+
+
+
+
++=======================================================================================+
+Troll
++=======================================================================================+
+Wounds:03/03; Move:06; Armored Move:06; Initiative:01; 
++---------------------------------------------------------------------------------------+
+Attacks:03; Weapon Skill:03; Bow Skill:00; Strength:04; Toughness:B;
++---------------------------------------------------------------------------------------+
+Has Chaotic Attributes.
+Subject to Stupidity
+Subject to Frenzy
+Bites and Claw attacks are Poisoned.
+Cause Fear in Regiments of Men Sized creatures and smaller, except for Elves.
++---------------------------------------------------------------------------------------+
+
+
++=======================================================================================+
+Hill Troll
++=======================================================================================+
+Wounds:03/03; Move:06; Armored Move:06; Initiative:01; 
++---------------------------------------------------------------------------------------+
+Attacks:03; Weapon Skill:02; Bow Skill:00; Strength:04; Toughness:B;
++---------------------------------------------------------------------------------------+
+Has Chaotic Attributes.
+Especially ferocious even for Troll kind. Little smaller than the True Troll.
+Subject to Stupidity
+Subject to Frenzy
+Bites and Claw attacks are Poisoned.
+Cause Fear in Regiments of Men Sized creatures and smaller, except for Elves.
++---------------------------------------------------------------------------------------+
+
+
++=======================================================================================+
+Spiked Troll
++=======================================================================================+
+Wounds:04/04; Move:06; Armored Move:06; Initiative:02; 
++---------------------------------------------------------------------------------------+
+Attacks:03; Weapon Skill:02; Bow Skill:00; Strength:04; Toughness:D;
++---------------------------------------------------------------------------------------+
+Has Chaotic Attributes.
+Although smaller, has ugly iron spikes growing from its tough hide, which are poisoned
+spikes. Is a variant coming from the Hill Troll.
+Subject to Stupidity
+Subject to Frenzy
+Bites and Claw attacks are Poisoned.
+Cause Fear in Regiments of Men Sized creatures and smaller, except for Elves.
++---------------------------------------------------------------------------------------+
+
+
++=======================================================================================+
+Two-Headed Troll
++=======================================================================================+
+Wounds:04/04; Move:07; Armored Move:07; Initiative:03; 
++---------------------------------------------------------------------------------------+
+Attacks:04; Weapon Skill:03; Bow Skill:00; Strength:04; Toughness:C;
++---------------------------------------------------------------------------------------+
+Has Chaotic Attributes.
+Subject to Stupidity
+Subject to Frenzy
+Bites and Claw attacks are Poisoned.
+Cause Fear in Regiments of Men Sized creatures and smaller, except for Elves.
++---------------------------------------------------------------------------------------+
+
+
+
+
+
+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Balrogs
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
+Balrogs are extremely strong and evil monsters, originally free spirits and 
+lesser dieties but corrupted and twisted into terrible demonic form.
+Originally their power was as spirits of fire and it is in fire that their greater 
+strength lies, fire weapons and magical fire attacks have no effect on them.
+
+Their chief weapons are a flaming sword and whip, which is of great length and 
+can be 'lashed' with a range of 6" like a missile weapon.
+
+Balrogs can cast fire related spells, Fire Blast, Flame Sheet and Fire Bolt and 
+have a Mastery Level of 4.
+
+Balrogs are not subject to Fear or Terror except where induced by Gods or greater Demons.
+
+Balrogs cause Fear in all enemy that can see them, and Terror in all enemy within 15".
+
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Balrog
++=======================================================================================+
+Wounds:15/15; Move:12; Armored Move:12; Initiative:10;
++---------------------------------------------------------------------------------------+
+Attacks:10; Weapon Skill:10; Bow Skill:10; Strength:06; Toughness:F;
++---------------------------------------------------------------------------------------+
+
++---------------------------------------------------------------------------------------+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Minotaurs
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
+Minotaurs, like Balrogs, were once spirits who, fallen and twisted by evil and hatred, have assumed
+gross physical shapes. Minotaurs, however, are much less powerful than Balrogs. They live away from
+light, amongst the darker parts of caves, often as solitary creatures or amongst Orcs and Goblins who
+both fear and respect them.
+
+Minotaurs are over l0r' in height and cause Fear in units of Men or Man size, or smaller, creatures
+(the only exception to this is Elves). They can use their horns to attack by charging with the same
+effect bonus as a mounted lancer.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Minotaur
++=======================================================================================+
+Wounds:04/04; Move:06; Armored Move:06; Initiative:03;
++---------------------------------------------------------------------------------------+
+Attacks:02; Weapon Skill:04; Bow Skill:02; Strength:03; Toughness:D;
++---------------------------------------------------------------------------------------+
+
++---------------------------------------------------------------------------------------+
+
+
+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Ogres
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
+Ogres are smaller and slightly more intelligent cousins of Trolls, they retain most of their
+unpleasant habits however. Ogres cannot Regenerate but are susceptible to Chaotic Attributes like
+trolls. They cause Fear in units of Man sized or smaller creatures (except Elves).
+Ogres are subject to Stupidity+1. An unusual variant of the Ogre form is the Goat Headed Ogre - a
+typical Chaos mutation. These are smaller than normal Ogres but capable of biting and stabbing with
+their teeth and horns which are often poisonous. Any Hit caused by one of these creatures has a 50%
+chance of being Poisonous.
+
++---------------------------------------------------------------------------------------+
+
+
++=======================================================================================+
+Ogre
++=======================================================================================+
+Wounds:03/03; Move:06; Armored Move:06; Initiative:03;
++---------------------------------------------------------------------------------------+
+Attacks:02; Weapon Skill:03; Bow Skill:02; Strength:03; Toughness:D;
++---------------------------------------------------------------------------------------+
+
++---------------------------------------------------------------------------------------+
+
+
++=======================================================================================+
+Goat Headed Ogre
++=======================================================================================+
+Wounds:02/02; Move:04; Armored Move:04; Initiative:03;
++---------------------------------------------------------------------------------------+
+Attacks:02; Weapon Skill:03; Bow Skill:02; Strength:02; Toughness:C;
++---------------------------------------------------------------------------------------+
+
++---------------------------------------------------------------------------------------+
+
+
+
+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Demons
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
+There are many kinds of demon - greater and lesser. 
+Demons are minor forms of the same sort of beings who make up Balrogs and
+other Powers, often they can take on various shapes. A typical small Demon, such as might be controlled
+by a Wizard, or accompany a Balrog.
+Demons are not subject to Fear or Terror unless caused by Greater Demons or Magic. They cause
+Fear in units of living creatures.
+
++---------------------------------------------------------------------------------------+
+
+
++=======================================================================================+
+Demon
++=======================================================================================+
+Wounds:01/01; Move:04; Armored Move:04; Initiative:06; 
++---------------------------------------------------------------------------------------+
+Attacks:02; Weapon Skill:06; Bow Skill:00; Strength:03; Toughness:B;
++---------------------------------------------------------------------------------------+
++---------------------------------------------------------------------------------------+
+
+
+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Dragons
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Varies
++---------------------------------------------------------------------------------------+
+For indeed Dragons are inclined to exhibit distinctive features, and
+may even be subject to Chaotic Attributes. 
+Dragons may be intelligent, can be Heroes or role-playing
+characters with a Leadership and Mastery Level for Magic. 
+Most Dragons, however, are dull - some are
+distinctly Stupid. 
+Within the mass of Dragons can be distinguished 7 main types.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Fire Dragon
++=======================================================================================+
+Wounds:10/10; Move:10; Armored Move:10; Initiative:03; 
++---------------------------------------------------------------------------------------+
+Attacks:04; Weapon Skill:07; Bow Skill:06; Strength:06; Toughness:F;
++---------------------------------------------------------------------------------------+
+Fire Breath - template of 4x2, throw to hit all figures within this area once, range 24in.
+Intelligent
++2 Initiative
+Wizards with Mastery Level 1 and 3 Spells
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Red Dragon
++=======================================================================================+
++---------------------------------------------------------------------------------------+
+Wounds:08/08; Move:05; Armored Move:05; Initiative:05; 
++---------------------------------------------------------------------------------------+
+Attacks:05; Weapon Skill:05; Bow Skill:05; Strength:05; Toughness:F;
++---------------------------------------------------------------------------------------+
+Intelligent
++1 Initiative
+Wizard with Matery Level 1 and 3 Spells
+Fire Breath - template of 4x2, throw to hit all figures within this area once, range 24in.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Black Dragon
++=======================================================================================+
+Wounds:10/10; Move:10; Armored Move:10; Initiative:03; 
++---------------------------------------------------------------------------------------+
+Attacks:04; Weapon Skill:06; Bow Skill:06; Strength:06; Toughness:F;
++---------------------------------------------------------------------------------------+
+Intelligent
++1 Initiative
+Wizard with Matery Level 2 and 3 Spells at level 1 and 3 spells at level 2.
+Acid Breath - template of 4x2, All within area affected. Regenerating creaturse so attacked may not attempt to regenerate and removed
+as dead. Range is 24in.
++---------------------------------------------------------------------------------------+
+
+
++=======================================================================================+
+Black Dragon
++=======================================================================================+
+Wounds:10/10; Move:10; Armored Move:10; Initiative:03; 
++---------------------------------------------------------------------------------------+
+Attacks:04; Weapon Skill:06; Bow Skill:06; Strength:06; Toughness:F;
++---------------------------------------------------------------------------------------+
+Intelligent
++1 Initiative
+Wizard with Matery Level 2 and 3 Spells at level 1 and 3 spells at level 2.
+Acid Breath - template of 4x2, All within area affected. Regenerating creaturse so attacked may not attempt to regenerate and removed
+as dead. Range is 24in.
++---------------------------------------------------------------------------------------+
+
+
+
+
+
+
+
+
+
+
+
+

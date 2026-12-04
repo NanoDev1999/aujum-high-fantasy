@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://dq4s2we2ka41"]
+
+[ext_resource type="PackedScene" uid="uid://nau1kleab5ee" path="res://Assets/ModelsCharacters/ImpBestiaryDMK/Imp.glb" id="1_gwqk8"]
+[ext_resource type="AnimationLibrary" uid="uid://bebh815bj7d7y" path="res://Assets/ModelsCharacters/ImpBestiaryDMK/Animations/ImpAnimationBlocking.glb" id="2_f6goh"]
+[ext_resource type="AnimationLibrary" uid="uid://b2iu8p6ra7mov" path="res://Assets/ModelsCharacters/ImpBestiaryDMK/Animations/ImpAnimationCasting.glb" id="3_w854o"]
+[ext_resource type="AnimationLibrary" uid="uid://dekhjqvxsnonn" path="res://Assets/ModelsCharacters/ImpBestiaryDMK/Animations/ImpAnimationCrawling.glb" id="4_jorro"]
+[ext_resource type="AnimationLibrary" uid="uid://dwk4sjli48dky" path="res://Assets/ModelsCharacters/ImpBestiaryDMK/Animations/ImpAnimationDying.glb" id="5_y1ol2"]
+[ext_resource type="AnimationLibrary" uid="uid://ciekqo6n0cvgc" path="res://Assets/ModelsCharacters/ImpBestiaryDMK/Animations/ImpAnimationGoingProne.glb" id="6_vo6tc"]
+[ext_resource type="AnimationLibrary" uid="uid://rw13senl3fo2" path="res://Assets/ModelsCharacters/ImpBestiaryDMK/Animations/ImpAnimationHurting.glb" id="7_x2w4x"]
+[ext_resource type="AnimationLibrary" uid="uid://dro6r0uvmljhp" path="res://Assets/ModelsCharacters/ImpBestiaryDMK/Animations/ImpAnimationIdling.glb" id="8_6k65p"]
+[ext_resource type="AnimationLibrary" uid="uid://c1a37cg45kt5r" path="res://Assets/ModelsCharacters/ImpBestiaryDMK/Animations/ImpAnimationInteracting.glb" id="9_jyunr"]
+[ext_resource type="AnimationLibrary" uid="uid://tqnopbyu1g3p" path="res://Assets/ModelsCharacters/ImpBestiaryDMK/Animations/ImpAnimationJumping.glb" id="10_2nkpw"]
+[ext_resource type="AnimationLibrary" uid="uid://m0wvkhrks5au" path="res://Assets/ModelsCharacters/ImpBestiaryDMK/Animations/ImpAnimationMeleeAttacking.glb" id="11_53oh6"]
+[ext_resource type="AnimationLibrary" uid="uid://bfou7ur0acu6c" path="res://Assets/ModelsCharacters/ImpBestiaryDMK/Animations/ImpAnimationRangedAttacking.glb" id="12_00kg7"]
+[ext_resource type="AnimationLibrary" uid="uid://ch5obwecp3maj" path="res://Assets/ModelsCharacters/ImpBestiaryDMK/Animations/ImpAnimationRunning.glb" id="13_hfdgh"]
+[ext_resource type="AnimationLibrary" uid="uid://dptfeuwx3wmov" path="res://Assets/ModelsCharacters/ImpBestiaryDMK/Animations/ImpAnimationWalking.glb" id="14_qdjy2"]
+
+[node name="ImpBestiaryDMK" unique_id=1999582003 instance=ExtResource("1_gwqk8")]
+
+[node name="Skeleton3D" parent="Armature" parent_id_path=PackedInt32Array(1290020428) index="0" unique_id=1160725971]
+bones/0/position = Vector3(0.0009590585, 6.2511774e-11, -0.0010487734)
+bones/0/rotation = Quaternion(-0.70701545, -0.011366311, -0.011366313, 0.70701545)
+bones/1/position = Vector3(-1.1641532e-10, 4.8428774e-08, 0.7828135)
+bones/1/rotation = Quaternion(0.7051437, 0.0027079645, 0.01960263, 0.7087883)
+bones/2/rotation = Quaternion(-0.14356375, -0.0015181329, 0.00043396122, 0.9896399)
+bones/3/rotation = Quaternion(0.15683758, -0.00065254985, 6.193747e-05, 0.9876242)
+bones/4/rotation = Quaternion(0.12805365, -0.00088557886, -0.0005461983, 0.9917668)
+bones/5/rotation = Quaternion(-0.0032540988, -0.016967518, 0.0072262986, 0.9998247)
+bones/6/rotation = Quaternion(-0.1891052, 0.032350898, -0.110448815, 0.97518915)
+bones/7/rotation = Quaternion(0.67657864, 0.44324994, 0.3304324, -0.4864004)
+bones/8/rotation = Quaternion(0.03539252, 0.7630566, -0.6355771, 0.11195513)
+bones/9/rotation = Quaternion(0.1628513, -0.39554667, 0.00090570573, 0.90389246)
+bones/10/rotation = Quaternion(-0.007834721, 0.2772258, 0.07822072, 0.9575835)
+bones/11/rotation = Quaternion(0.032732315, 0.7977843, -0.026509749, 0.60147)
+bones/12/rotation = Quaternion(4.3130035e-06, -1.24920725e-05, 7.4472084e-08, 1)
+bones/15/rotation = Quaternion(0.03265197, 0.79588574, -0.026618492, 0.6039796)
+bones/16/rotation = Quaternion(-3.240361e-07, 7.4170406e-05, 2.9862747e-08, 1)
+bones/18/rotation = Quaternion(7.4485116e-09, 0.99995667, 2.0483439e-08, 0.009309715)
+bones/19/rotation = Quaternion(0.03254288, 0.7934183, -0.026749758, 0.6072172)
+bones/20/rotation = Quaternion(-1.2700202e-06, 0.00019646162, -2.9710467e-08, 1)
+bones/23/rotation = Quaternion(0.25359592, 0.91661537, 0.30775058, -0.028196853)
+bones/24/rotation = Quaternion(0.326364, 0.045272145, -0.18503472, 0.9258506)
+bones/27/rotation = Quaternion(0.69391286, -0.42050353, -0.31444716, -0.49273187)
+bones/28/rotation = Quaternion(0.006936159, -0.7561197, 0.62126774, 0.20557562)
+bones/29/rotation = Quaternion(0.16216877, 0.5485511, 0.093008846, 0.8149494)
+bones/30/rotation = Quaternion(-0.068868294, -0.5403583, 0.033130493, 0.8379573)
+bones/31/rotation = Quaternion(0.03274694, -0.79778385, 0.026513908, 0.60146964)
+bones/32/rotation = Quaternion(-8.700607e-06, 1.2574168e-05, 4.432245e-06, 1)
+bones/34/rotation = Quaternion(-7.1516474e-17, 0.99993944, -1.303512e-08, -0.011005622)
+bones/35/rotation = Quaternion(0.03267093, -0.7958845, 0.026632354, 0.60397947)
+bones/36/rotation = Quaternion(-1.927467e-05, -7.498316e-05, -1.0503334e-05, 1)
+bones/39/rotation = Quaternion(0.032555073, -0.79341733, 0.026756505, 0.60721767)
+bones/40/rotation = Quaternion(-1.3006163e-05, -0.00019778975, -2.3837138e-07, 1)
+bones/42/rotation = Quaternion(-1.558188e-15, 0.99979985, 3.7243235e-09, -0.020007296)
+bones/43/rotation = Quaternion(-0.25358564, 0.91660404, 0.30779424, 0.0281802)
+bones/44/rotation = Quaternion(0.32640097, -0.04528214, 0.18500102, 0.9258438)
+bones/47/rotation = Quaternion(0.98791504, 0.008102284, -0.12025872, 0.097448096)
+bones/48/rotation = Quaternion(0.2035404, 7.8141784e-05, -7.8260986e-05, 0.97906655)
+bones/49/rotation = Quaternion(-0.6450922, -0.023454897, 0.04875193, 0.76218724)
+bones/50/rotation = Quaternion(0.004916179, 0.96912223, -0.24209982, -0.04653808)
+bones/51/rotation = Quaternion(0.9962876, -0.017780052, 0.03654598, 0.07589024)
+bones/52/rotation = Quaternion(0.22183254, 7.798529e-05, -8.5497355e-05, 0.9750848)
+bones/53/rotation = Quaternion(-0.6744154, -0.002008667, -0.055865157, 0.73623294)
+bones/54/rotation = Quaternion(-0.0047564195, 0.9683862, -0.24505498, 0.046408672)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." index="1" unique_id=921337818]
+libraries/ImpAnimationBlocking = ExtResource("2_f6goh")
+libraries/ImpAnimationCasting = ExtResource("3_w854o")
+libraries/ImpAnimationCrawling = ExtResource("4_jorro")
+libraries/ImpAnimationDying = ExtResource("5_y1ol2")
+libraries/ImpAnimationGoingProne = ExtResource("6_vo6tc")
+libraries/ImpAnimationHurting = ExtResource("7_x2w4x")
+libraries/ImpAnimationIdling = ExtResource("8_6k65p")
+libraries/ImpAnimationInteracting = ExtResource("9_jyunr")
+libraries/ImpAnimationJumping = ExtResource("10_2nkpw")
+libraries/ImpAnimationMeleeAttacking = ExtResource("11_53oh6")
+libraries/ImpAnimationRangedAttacking = ExtResource("12_00kg7")
+libraries/ImpAnimationRunning = ExtResource("13_hfdgh")
+libraries/ImpAnimationWalking = ExtResource("14_qdjy2")

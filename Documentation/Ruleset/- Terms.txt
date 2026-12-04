@@ -1,0 +1,47 @@
++~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~+
+Terms
++~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~+
+
+
+
+
+
+
+
+
+Individual = Single being within a Regiment.
+Regiment = 5 to 30 individuals acting together in a formation. 
+Should be all the same, except for the Champion?
+
+Battalion = Regiments consisting of a maximum 1000 Points
+Army = 3 Battallions
+
+
+
+
+
+
+M - Move Rate
+Ws - Weapon Skill Level
+Bs - Bow Skill Level
+S - Strength Grade
+T - Toughness Grade
+W - Number of Wounds
+I - Initiative Level
+A - Number of Attacks per Turn
+
+
+
+Basic Weapon - Weapon the Individual gets for Free.
+Armor - Yes or No value. No means they cannot have armor other than Shields.
+
+Rare - Indicates the Maximum amount of Individuals that can exist within 1 Army
+as the Individual is classified as rare.
+
+
+
+
+
+
+
+

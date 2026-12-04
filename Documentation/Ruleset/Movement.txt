@@ -1,0 +1,146 @@
++~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~+
+Movement
++~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~+
+
+
+
+
+
+
++=======================================================================================+
+Regiment Movement Table
++=======================================================================================+
+Regiment Type           | Movement (Inches)
+Halfling                | 3
+Armoured Halfling       | 2
+Orc                     | 4
+Armoured Orc            | 3
+Dwarf (Armoured or not) | 3.5
+Man                     | 4
+Armoured Man            | 3
+Elf                     | 4.5
+Armoured Elf            | 4
++---------------------------------------------------------------------------------------+
+
+
+
+
++=======================================================================================+
+Regiment Movement Table - Cavalry
++=======================================================================================+
+Regiment Type | Movement (Inches)
+Horses     | 8
+Wolves     | 9
+Boars      | 7
++---------------------------------------------------------------------------------------+
+
+
+
++=======================================================================================+
+Difficult Ground
++=======================================================================================+
+Difficult Ground is counted 2 inches instead of 1 inch.
+Difficult Ground Examples:
+Woods
+Steep Slopes
+Fords
+Soft Sands
+Brush
+Scrub
+Stairs
+Ladders
+Debris
+Marsh
+Bog
++---------------------------------------------------------------------------------------+
+
+
+
+
++=======================================================================================+
+Crossing Obstacles
++=======================================================================================+
+Crossing an Obstacle causes the Regiment to lose half of it's Movement.
+Obstacles Examples:
+Hedges
+Walls
+Doors
+Windows
+Ditches
++---------------------------------------------------------------------------------------+
+
+
+
+
++=======================================================================================+
+Charge, Countercharge, Run Away
++=======================================================================================+
+In the 1st Movement Phase, if a Regiment intends to move into HtHC 
+then they may double their Movement in a Charge of a Straight Line.
++---------------------------------------------------------------------------------------+
+If Regiments are charged then they may immediately elect to Countercharge.
+Countercharges receive the same bonuses as a normal charge.
+Infantry may not Countercharge Mounted Regiments.
+Countercharging Regiments move at the same time as Charging Regiments,
+resulting the clash to occur somewhere between the original starting positions,
+using some math to determine the exact point of clash.
+Regiments using Missiles may elect to Stand and Fire instead of Countercharging,
+but must reduce 1 from their Roll to Hit.
++---------------------------------------------------------------------------------------+
+If Regiments are charged then they may immediately elect to Run Away.
+The Regiments immediately make a full charge distance away from the Regiments.
+If the Chargers catch up with them, then the evading unit will be caught.
+The Regiment is automatically routed.
+Chargers may then strike a Free Blow, striking as normal, disregarding shields.
+Routed Regiments may not defend themselves or fight back..
++---------------------------------------------------------------------------------------+
+
+
+
+
+
+
++=======================================================================================+
+Moving Regiments
++=======================================================================================+
+A Regiment may be moved by Wheeling or Turning.
++---------------------------------------------------------------------------------------+
+Wheeling is when a Regiment pivots around one of its flanks,
+changing its facing, while keeping one flank in place.
+When doing this, the movement of the outermost flank is used to determine
+how much Movement has been used.
++---------------------------------------------------------------------------------------+
+Turning is when all members of a Regiment change their facing, staying in same position.
+turning in any direction consumes half the Regiment's Movement for that phase.
++---------------------------------------------------------------------------------------+
+
+
+
+
++=======================================================================================+
+Changing Formation
++=======================================================================================+
+Intelligent Regiments may expand or contract their formation by 4 Units.
+May be done while moving at no penalty.
+Stationary Regiments may do this by 8 Units.
++---------------------------------------------------------------------------------------+
+Stupidity Regiments can do this by 2 Units during Movement, 4 while stationary.
++---------------------------------------------------------------------------------------+
+
+
++=======================================================================================+
+Interpenetration
++=======================================================================================+
+Friendly Regiments can move through each other only in Skirmish formation, 
+with one Regiment standing still.
++---------------------------------------------------------------------------------------+
+
+
+
+
+
+
+
+
+
+

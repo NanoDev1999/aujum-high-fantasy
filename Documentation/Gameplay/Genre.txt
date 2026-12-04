@@ -1,0 +1,59 @@
+
+
+
+
+Aujum: High Fantasy
+
+Genre: RTS + ARTS + FPS + RPG + Adventure
+
+Camera should be in two positions to make it fair for everyone playing.
+
+Top down RTS, similar to Starcraft and Warcraft.
+
+FPS similar to games like Halo and Doom.
+
+The general gist of the game, is that you are a Commander of an Army.
+
+You build your Army using a Point Buy system,
+
+then at the start deploy them where you think it should be on the battlefield.
+
+You can swap between RTS and FPS modes during the battle, allowing you to directly control heros to
+fight others on the battle field in a skilled 1vX type manner.
+
+When Units are not directly controlled, you give basic RTS commands to them.
+
+What if you controlled them in a similar manner to giving orders, then they followed them, then
+they executed as best as they could.
+
+You can't directly control them as in most RTS, just general RTS orders, and you as a direct commander,
+lead the troops into battle with your specific hero unit.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

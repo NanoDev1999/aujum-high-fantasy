@@ -1,0 +1,110 @@
++~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~+
+Traits
++~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~+
+
+
+Traits are special qualities that creatures might have.
+
+
+
++=======================================================================================+
+Flying Creatures
++=======================================================================================+
+On their active turn, at the start of the movement phases
+Flying Creatures may
+Remain Airborne
+Land
+Take Off
+
+Airborne means that the creature is removed off the table and effect events on the table.
+They are not able to attack or be attacked even if both
+
+Landing allows them to drop anywhere on the table, including into HtHC.
+Hovering counts as being landed.
+
+Taking Off means the Regiment goes Airborne.
+
+If two Flying Regiments want to land in a same location, they fight each other in the air rather than any ground troops. this is treated as HtHC.
+
+Flying Regiments that are pushed back become airborne.
+
+Landing into HtHC counts as charging. Cannot be Countercharged.
+
+Flying Regiments get +4 Initiative.
+Weapon Length is always Pike.
+Opposing Regiments always have a -1 in HtHC To Hit and -2 in Ranged To Hit
+
+Flying Regiments that can walk on ground normally and choose to do so are treated as non-Flying Regiments if they wish.
+
++---------------------------------------------------------------------------------------+
+
+
+
+
+
+
++=======================================================================================+
+Poison
++=======================================================================================+
+Poison attacks that hit must be saved against.
+They must save or die instantly.
+Each poison hit is saved seperately.
+Save Throw is based on the creatures strength grade.
+Strength grade 1 saves on a 6.
+Grade 2 saves on a 5-6
+And so on
+Wearing Metal armor adds +1 to the Save Throw.
++---------------------------------------------------------------------------------------+
+
+
+
+
+
+
++=======================================================================================+
+Regeneration
++=======================================================================================+
+When a Regiment Individual with Regeneration is wounded, instead of removing it, 
+mark it to show it is regenerating and it takes no more part in combat but it 
+moves with the Regiment.
+At the end of each Player's Current Phase roll a 1d6 for regeneration
+1-2 | Failed, Individual is dead and removed.
+3-4 | Still regenerating
+5-6 | Regenerating, acts as normal.
++---------------------------------------------------------------------------------------+
+
+
+
+
++=======================================================================================+
+Animals
++=======================================================================================+
+Animals are not subject to Morale.
+All Animals are Stupid.
+Magical or Fantasy Animals (Giant Rats, Giant Wolves) are considered 
+semi-intelligent and not considered Stupid as long as they are ridden or 
+lead by an intelligent creature.
++---------------------------------------------------------------------------------------+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

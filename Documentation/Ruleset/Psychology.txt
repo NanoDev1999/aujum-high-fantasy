@@ -1,0 +1,133 @@
++~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~+
+Psychology
++~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~+
+
+
+
+
+
+
+
++=======================================================================================+
+Hatred
++=======================================================================================+
+Regiments that hate other Regiments must move towards the Hated Regiment when possible
+and Charge whenever they are within charge range.
+If there are two or more Hated Regiments, move towards whichever is mentioned in the list
+first, and if the same, then move toward the nearest.
++---------------------------------------------------------------------------------------+
+
+
+
+
+
++=======================================================================================+
+Fear
++=======================================================================================+
+When a Regiment targets something that it fears it must roll a 1d6 and consult the
+Fear Effect Table
+
+When a Regiment is targetted by something that it fears it must roll a 1d6 and consult the
+Fear Effect Targetted Table
++---------------------------------------------------------------------------------------+
+
+
++=======================================================================================+
+Fear Effect Targeting Table
++=======================================================================================+
+1d6 | Effect
+1   | May not attack. Must spend one turn retreating.
+2-3 | May fire but not charge.
+4-6 | Behave Normally
++---------------------------------------------------------------------------------------+
+
+
++=======================================================================================+
+Fear Effect Targetted Table
++=======================================================================================+
+1d6 | Effect
+1   | Break and Rout if charged or shot at. 
+2-3 | Break and rout if charged.
+4-6 | Behave Normally
++---------------------------------------------------------------------------------------+
+
+
+Creatures over 10ft tall cause Fear in units of Man sized creatures or smaller.
+
+Elves are fearless and are not effected by Fear.
+
+
+
+
+
+
++=======================================================================================+
+Terror
++=======================================================================================+
+If troops are Terrified of something then they also automatically Fear it.
+All Fear Rules apply, but must subtract 1 from Fear Dice Roll Result
+The first time a Regiment comes within 15in. to a Regiment it is Terrified of, 
+it must roll a 2d6 on the Terrified Effect Table
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Terrified Effect Table
++=======================================================================================+
+2d6     | Effect
+2-3     | Frozen in terror. Do nothing but defend until Regiment moves more than 15in. away.
+4       | Drop weapons, shields, and flee the battlefield.
+5       | Break and Rout
+6-7     | Run away from the Terrorising Regiment and do not stop until at least 25in. away.
+8-12    | Behave Normally
++---------------------------------------------------------------------------------------+
+
+
+
+
+
++=======================================================================================+
+Frenzy
++=======================================================================================+
+Some Regiments may go into a Frenzy.
+Roll a 1d6 at the start of the player's turn.
+On rolls of 5-6 the Regiment goes into a Frenzy.
+
+In a Frenzy the Regiment must do the following:
+1. Discard all armor.
+2. Move at charge speed towards the Nearest Enemy, prefering Hated Enemy
+3. Always pursue fleeing enemy.
+3. Gain +4 Initiative Bonus
+4. Gain +1 Wound Point while Frenzied (ignore the effects of the first wound, if any)
+5. Gain +2 Combat To Hit Bonus
+6. May Roll 1d6 at the start of each turn to see if the Frenzy continues. A 1 stops the Frenzy.
+
++---------------------------------------------------------------------------------------+
+
+
+
+
+
++=======================================================================================+
+Stupidity
++=======================================================================================+
+Regiments who suffer from Stupidity have the following disadvantages:
+
+1. Attack any troops they come into base to base contact with, even friendlies.
+
+2. At start of turn roll a 1d6, on a 
+1 | Regiment becomes confused and may not move this turn.
+2 | Regiment is slightly confused and cannot change formation this turn.
+3-6 | Behave Normally
+
+3. Troops who are in under the effects of Frenzy, Fear, or Terror, do not roll for Stupidity.
+4. If they are Stupid -1, then they subtract 1 from their Stupidity roll.
+If Stupid +1 then they add 1 to their Stupidity roll.
+
+5. Stupid Regiments rarely fight with Armor or proper weapons.
+
++---------------------------------------------------------------------------------------+
+
+
+
+
+

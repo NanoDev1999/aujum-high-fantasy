@@ -1,0 +1,64 @@
+
+
+
+
+
+AoE Healing
+Single target Damage
+Single Target Healing
+
+Shields
+Dispells
+
+Charge up healing - depending on time held more heals.
+PAssive ability - adds more healing depending on how much health the target has lost
+
+
+Healing Projectile - hits it heals
+
+
+
+Charge Up beam - bounces to chains others depending on time charged
+
+
+
+COMBOS:
+
+Consecrating Wave - wends wave of healing and damage,
+combos with dispel if you use it on a silenced target
++
+targetted aoe heal and applies silence
+
+
+
+
+Wings of salvation - Dash to target and heal, animation lock
++
+Healing Touch - Touch Target
+
+
+
+
+Flash Cure - Instantly heals target ally
+Used with other spells,
+Flash cure is the mega heal, but ytou pair it with a specific ability
+
+
+
+Purify
+Dispells
+
+
+
+
+Mana Regen Mechanics - Bless Weapon, Imbues something with mana regen.
+
+
+Allow resurection outside of combat to be instant.
+
+
+
+
+
+
+

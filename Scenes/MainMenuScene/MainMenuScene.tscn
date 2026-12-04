@@ -1,0 +1,201 @@
+[gd_scene format=3 uid="uid://4463v486i6vw"]
+
+[ext_resource type="Script" uid="uid://b5278upqbqh1w" path="res://Scenes/MainMenuScene/MainMenuScript.cs" id="1_main_menu"]
+[ext_resource type="PackedScene" uid="uid://co7hr2kkhruvv" path="res://Scenes/OptionsMenuScene/OptionsMenuScene.tscn" id="2_options_menu"]
+
+[node name="MainMenuScene" type="Control" unique_id=1306473612]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_main_menu")
+
+[node name="BackgroundColorRect" type="ColorRect" parent="." unique_id=651417918]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.024667172, 0.15048131, 0.19070888, 1)
+
+[node name="TitleRichTextLabel" type="RichTextLabel" parent="." unique_id=263208458]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -309.0
+offset_top = 100.0
+offset_right = 309.0
+offset_bottom = 188.0
+grow_horizontal = 2
+theme_override_font_sizes/normal_font_size = 64
+text = "Aujum High Fantasy"
+fit_content = true
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MainMenuButtonsVBoxContainer" type="VBoxContainer" parent="." unique_id=93861946]
+visible = false
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 100.0
+offset_top = -287.5
+offset_right = 547.0
+offset_bottom = 287.5
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="SoloCampaignButton" type="Button" parent="MainMenuButtonsVBoxContainer" unique_id=799557014]
+custom_minimum_size = Vector2(300, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Solo Campaign"
+
+[node name="FriendCampaignButton" type="Button" parent="MainMenuButtonsVBoxContainer" unique_id=1359231828]
+custom_minimum_size = Vector2(300, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Friend Campaign"
+
+[node name="OptionsButton" type="Button" parent="MainMenuButtonsVBoxContainer" unique_id=1068151090]
+custom_minimum_size = Vector2(300, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Options"
+
+[node name="ExitButton" type="Button" parent="MainMenuButtonsVBoxContainer" unique_id=398789886]
+custom_minimum_size = Vector2(300, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Exit"
+
+[node name="SoloCampaignButtonsVBoxContainer" type="VBoxContainer" parent="." unique_id=298362885]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 100.0
+offset_top = -287.5
+offset_right = 547.0
+offset_bottom = 287.5
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="NewSoloCampaignButton" type="Button" parent="SoloCampaignButtonsVBoxContainer" unique_id=1837316861]
+custom_minimum_size = Vector2(300, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "New Solo Campaign"
+
+[node name="LoadSoloCampaignButton" type="Button" parent="SoloCampaignButtonsVBoxContainer" unique_id=293174590]
+custom_minimum_size = Vector2(300, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Load Solo Campaign"
+
+[node name="BackSoloCampaignButton" type="Button" parent="SoloCampaignButtonsVBoxContainer" unique_id=1948572078]
+custom_minimum_size = Vector2(300, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Back"
+
+[node name="NewSoloCampaignVBoxContainer" type="VBoxContainer" parent="." unique_id=2100983385]
+visible = false
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 651.0
+offset_top = -287.5
+offset_right = 1251.0
+offset_bottom = 287.5
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="NewSoloCampaignTitleRichTextLabel" type="RichTextLabel" parent="NewSoloCampaignVBoxContainer" unique_id=1889163781]
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 40
+text = "Start New Solo Campaign"
+fit_content = true
+scroll_active = false
+
+[node name="ForcesOfGoodCampaignButton" type="Button" parent="NewSoloCampaignVBoxContainer" unique_id=147566372]
+custom_minimum_size = Vector2(300, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Forces of Good Campaign"
+
+[node name="ForcesOfEvilCampaignButton" type="Button" parent="NewSoloCampaignVBoxContainer" unique_id=217742723]
+custom_minimum_size = Vector2(300, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Forces of Evil Campaign"
+
+[node name="ForcesOfIndependenceCampaignButton" type="Button" parent="NewSoloCampaignVBoxContainer" unique_id=1703209026]
+custom_minimum_size = Vector2(300, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Forces of Independence Campaign"
+
+[node name="FriendCampaignButtonsVBoxContainer" type="VBoxContainer" parent="." unique_id=1728835612]
+visible = false
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 100.0
+offset_top = -287.5
+offset_right = 547.0
+offset_bottom = 287.5
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="NewFriendCampaignButton" type="Button" parent="FriendCampaignButtonsVBoxContainer" unique_id=1349231827]
+custom_minimum_size = Vector2(300, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "New Friend Campaign"
+
+[node name="LoadFriendCampaignButton" type="Button" parent="FriendCampaignButtonsVBoxContainer" unique_id=587110366]
+custom_minimum_size = Vector2(300, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Load Friend Campaign"
+
+[node name="BackFriendCampaignButton" type="Button" parent="FriendCampaignButtonsVBoxContainer" unique_id=1452026720]
+custom_minimum_size = Vector2(300, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Back"
+
+[node name="OptionsButtonsVBoxContainer" type="VBoxContainer" parent="." unique_id=1408734308]
+visible = false
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 100.0
+offset_top = -287.5
+offset_right = 547.0
+offset_bottom = 287.5
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="BackOptionsButton" type="Button" parent="OptionsButtonsVBoxContainer" unique_id=876846889]
+custom_minimum_size = Vector2(300, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Back"
+
+[node name="OptionsMenuScene" parent="." unique_id=584332997 instance=ExtResource("2_options_menu")]
+visible = false
+layout_mode = 1
+offset_left = 651.0
+offset_top = 240.0
+offset_right = -569.0
+offset_bottom = -140.0

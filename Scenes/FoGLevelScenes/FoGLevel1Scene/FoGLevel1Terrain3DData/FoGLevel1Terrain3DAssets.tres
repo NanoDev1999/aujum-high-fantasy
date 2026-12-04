@@ -1,0 +1,54 @@
+[gd_resource type="Terrain3DAssets" format=3 uid="uid://cjjhkirdb6ltm"]
+
+[ext_resource type="Texture2D" uid="uid://ctexvo50k8j4k" path="res://Assets/Textures/RockyTerrain03/RockeyTerrain03PackedAlbedo.png" id="1_hcu4d"]
+[ext_resource type="Texture2D" uid="uid://bp7fyoc7aat5q" path="res://Assets/Textures/RockyTerrain03/RockeyTerrain03PackedNormalRoughness.png" id="2_nfc5p"]
+[ext_resource type="Texture2D" uid="uid://60d3il4xjpad" path="res://Assets/Textures/Ground086/Ground086AlbedoHeight.png" id="3_21g1j"]
+[ext_resource type="Texture2D" uid="uid://dbuv5krblgy7g" path="res://Assets/Textures/Ground086/Ground086NormalRoughness.png" id="4_tlw80"]
+[ext_resource type="Texture2D" uid="uid://cxkt8w3upklvu" path="res://Assets/Textures/BrownMudLeaves01/BrownMudLeavesAlbedoHeight.png" id="5_vmy6r"]
+[ext_resource type="Texture2D" uid="uid://cbeq8q3fxqsso" path="res://Assets/Textures/BrownMudLeaves01/BrownMudLeavesNormalRoughness.png" id="6_2lyqx"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rhdnl"]
+transparency = 4
+cull_mode = 2
+vertex_color_use_as_albedo = true
+backlight_enabled = true
+backlight = Color(0.5, 0.5, 0.5, 1)
+distance_fade_mode = 1
+distance_fade_min_distance = 128.0
+distance_fade_max_distance = 96.0
+metadata/terrain3d_generated_material = true
+
+[sub_resource type="Terrain3DMeshAsset" id="Terrain3DMeshAsset_ugf24"]
+generated_type = 1
+height_offset = 0.5
+density = 10.0
+material_override = SubResource("StandardMaterial3D_rhdnl")
+last_lod = 0
+last_shadow_lod = 0
+lod0_range = 128.0
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_hcu4d"]
+name = "RockeyTerrain03PackedAlbedo"
+albedo_texture = ExtResource("1_hcu4d")
+normal_texture = ExtResource("2_nfc5p")
+uv_scale = 0.01
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_m2rgd"]
+name = "Ground086AlbedoHeight"
+id = 1
+albedo_color = Color(0.8474744, 0.84747446, 0.84747446, 1)
+albedo_texture = ExtResource("3_21g1j")
+normal_texture = ExtResource("4_tlw80")
+normal_depth = 2.0
+ao_strength = 1.0
+ao_light_affect = 1.0
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_okw2b"]
+name = "BrownMudLeavesAlbedoHeight"
+id = 2
+albedo_texture = ExtResource("5_vmy6r")
+normal_texture = ExtResource("6_2lyqx")
+
+[resource]
+mesh_list = Array[Terrain3DMeshAsset]([SubResource("Terrain3DMeshAsset_ugf24")])
+texture_list = Array[Terrain3DTextureAsset]([SubResource("Terrain3DTextureAsset_hcu4d"), SubResource("Terrain3DTextureAsset_m2rgd"), SubResource("Terrain3DTextureAsset_okw2b")])

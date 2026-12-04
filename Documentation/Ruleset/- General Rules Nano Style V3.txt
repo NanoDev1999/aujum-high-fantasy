@@ -1,0 +1,348 @@
+
+https://rpggeek.com/
+https://boardgamegeek.com/
+https://rpggeek.com/rpgcategory/2084/scenario-adventure-module
+
+
+
+
+
+
+
+
+
+
+
+Part A Sample Structure (Use this as an example set of folders used in previous games, some will need tooling and renaming.)
+
+(Folders)
+Archive - Lists the Archive text docs of the game save places and such.
+Aujum Campaign - This is the ongoing campaign folder, sorted by episodes with XXX - Episode name.txt
+(it also has a folder corresponding to source material of each episode, maps, sourcebook, tokens, etc.)
+(It also has character sheets of the Aujum Campaign)
+(It also has a Crew - Aujum sheet, or party, etc. which has details about what the party has as a group)
+Source Material - This is where the source materials for the edition of the game is, whether completed or not.
+Within the folder is the Finished section
+
+- Terms.txt - Easy index of Definitions for the Ruleset
+- TODO.txt - Things to fix within the ruleset.
+001 - Rules Nano Style - General rules and intro point.
+Animals - Deals with Animal Stats
+Character Creation
+Character Improvement / Character Leveling Up
+Character Sheet - Blank
+Characteristics (Traits)
+Combat - General
+Combat - Ranged (Projectile)
+Combat - Melee
+Combat - Underwater
+Combat - Grappling
+Combat - Possession
+Contacts (Better word for NPCs)
+Damage
+Equipment - Ammo
+Equipment - Armor
+Equipment - Communications
+Equipment - Disguises
+Equipment - Explosives
+Equipment - Gasses
+Equipment - General
+Equipment - Tools of the Trade
+Equipment - Poisons
+Equipment - Vehicles
+Equipment - Weapons - Ranged
+Equipment - Weapons - Firearms
+Equipment - Weapons - Melee
+Equipment - Wearables
+Fall Damage
+Fame, Fortune, Luck Points
+Glossary of Terms
+Guards
+Healing
+Villains
+Languages
+Magic - General
+Magic - Spells
+Magic - Rituals
+Magic - Items
+Monsters - (Sourcebook Name)
+Movement
+Police
+Rest and Recuperation
+Security Systems
+Spy Networks
+Skills
+Tips
+Traits (Characteristics)
+Unconsciousness
+
+As mentioned, this should be tooled per section of your game where termiology makes sense,
+Contacts could be called NPCs, Allies, or Points of Contact, or Characters of Interest, etc.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+What to do about Deadly Encounters?
+In games many times encounters will be deadly.
+Most of the time this comes from randomly generated events,
+with bad rolls, for example 1d10 Monsters + 1d10 Monsters.
+In this case, PCs must be able to run away,
+but this is often not the case.
+Games should always be winnable if done correctly,
+as long as the players are not playing stupidly.
+However in this situation when facing a deadly encounter,
+let it happen, let the PCs die, then restart,
+and half it.
+However if the intent is for them to run away, then they should do so,
+or take a different approach.
+But if they are facing 10 Monsters + 10 Monsters,
+and its an ambush, this will certainly lead to death.
+Let the combat play out.
+Upon reaching 0 HP with all characters (all unconscious)
+then reset the encounter with Half the Monsters,
+and so forth, and so on, until success can be reached.
+However as consequence, consider removing some loot,
+losing some credits gold, etc, or expending resources.
+You should always play the encounter, just because it
+will make you think about how to successfully play in combat,
+and it will make you try to win, and sometimes you get lucky.
+If a certain class or negative trait is disrupting gameplay,
+for example the Android fear save in Mothership, then consider,
+removing it in your version of the game.
+This is especially true as in most games,
+you should only be playing a squad of 3 characters solo.
+
+
+
+
+
+
+For Random Encounters, just go down the list,
+no need to roll,
+usually higher numbers are harder or better loot.
+
+
+
+
+
+What to do about boring combats?
+In general if a combat has already been done before,
+don't do it again.
+If the heros are capable of taking on the challenge, and can do so
+without much problem, then you can use similar outcomes 
+to reduce the stats of the allies.
+Taking their resources to "skip" the combat so to speak.
+This can only be done in combats that have already been done,
+or less amount.
+For example, the first time fighting goblins, you fight 4 goblins,
+but the 2nd time, you find 2 goblins, in this case the 2nd time can be skipped.
+But on the 3rd time, you find 6 goblins, you must fight this as its a greater challenge.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+You only want to play with 3 characters at a time.
+Generally, double the combatantans is how much your part of 3 can take.
+Anything more you should probably run unless the enemies are weak.
+
+
+
+
+
+
+
+
+Example Block:
+
+
+Instead of double lines, you probably need to make a new txt file to include that information.
+
+
+
+
++~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~+
+Chapter Block Name
++~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Section Block Name
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+
+
+
+
++=======================================================================================+
+Information Block Name
++=======================================================================================+
+Section Description
++---------------------------------------------------------------------------------------+
+Section Stats
++---------------------------------------------------------------------------------------+
+
+
+
+
++=======================================================================================+
+NAME
++=======================================================================================+
+DESCRIPTION
++---------------------------------------------------------------------------------------+
+SIZE; SPEED
++---------------------------------------------------------------------------------------+
+HP; ARMOR; DEFENSES
++---------------------------------------------------------------------------------------+
+ATTACKS
++---------------------------------------------------------------------------------------+
+SPECIAL ABILITIES
++---------------------------------------------------------------------------------------+
+
+
+
+
+
+
+
+
+
+Use .txt files with Txt Syntax:
+Examples:
+>>> COOL RED <<
+``heading tag
+'tag'
+https://some-url.com
+~~~~highlighted note~~~
+2021/08/05 (date)
+<<quote or code block — can spread across multiple lines>> (or “ and ”)
+// (divider, must have a space on either side; or 🙼)
+[xxx]
+* hell
+1. Nothing wrong here
+Page Hello 1 
+Section 
+Part A 
+-*-
+* xxx
+[xxx]
+Part I.
+Section A
+Page 1
+A. 
+1. 
+一 xx
+甲. xxx
+第一章 xxx
+第2回 xxx
+第 3 节 xxx
+...
+
+
+
+
+
+
+
+
+
+
+
+
+At the start of play, read over the General Rules, and Basic Rules for the Game you are playing just to refresh.
+
+
+
+Most rules will be simplified for convinience sake as well as allowing choice when it comes to more flavor things.
+
+When creating a character, attributes will be set at 75% of max allowed with the 1, 2, or 3 set to max allowed. This represents that they are true heros.
+
+They receive max starting gold possible during character creation, as well as in rewards.
+
+Healing, Time, and Rest is done with the assumption that Characters are going to find a way to do that in the day.
+Healing amounts should be liberal, with the idea that they can regenerate fairly quickly as they are heros. 
+
+Encumberance is rarely considered unless it really needs to be considered.
+
+Use common sense to resolve any issues the rules don't state.
+
+If random chances happen or random event tables of some kind, try to work in a way so that they all happen, rather than by random chance. 
+This includes rumor tables, encounter tables, etc. 
+For random rumors players should learn them all. 
+For random encounters players should experience all unique ones.
+
+
+
+
+
+Use AI to make Tables!
+
+Please convert text in this image, that is in a Table, to a text Table.
+Put in a code block.
+Columns should be seperated with the | symbol.
+
+
+
+
+
+
+
+
+
+When making Tables, if there is a large amouunt, try to make a short chart without all the details, let the players go to the info block for the item or thing.
+
+
+
+
+
+
+
+
+
+
+Use:
+
+
+
+
+
+
+
+
+
+
