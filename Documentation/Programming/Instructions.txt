@@ -41,6 +41,73 @@ Next:
 
 Unit Selection
 
+So now that we have two units in the FoGLevel1Scene, let's work on basic unit selection.
+
+Right now let's assume that they both belong to us.
+
+We need to select them as if they are Units we control.
+
+Which should be in its own script handler file called UnitSelectionManager.cs which I have already created.
+
+Right now there should be 4 Unit Alliance States,
+1. Owned
+2. Friendly
+3. Neutral
+4. Enemy
+
+
+So we need somewhat of a fake Unit Trait software file that will be associated to every Unit in the game.
+
+This file will be called UnitAttributes.cs and it will be associated to every unit on the game,
+meaning that every unit is expected to have this file upon it.
+
+It will have things like health, attack rating, etc. 
+
+We just need a holder file for now.
+
+We also need a scene for every Unit Type in the game.
+
+The UnitType we are going to work with is the
+Scenes\UnitTypeScenes\GoblinScenes\RedGoblinScene.tscn
+
+
+So we have 3 tasks
+
+First Generate the UnitAttributes.cs in a way that makes sense to contain things like Health,
+States, traits, other attributes. We should use enums here, and we can place the Enums in their own files somewhere else,
+such as in the Code\Scripts\UnitAttributes folder,
+
+AttributeNameEnum.cs would be a name for example.
+
+
+Then we can generate the UnitAttaributes.cs using the enums that a Unit should have.
+
+After that we need to associate this to RedGoblinScene.tscn,
+
+which is already in our FogLevel1Scene.tscn
+
+After that we need to come up with a basic selection type manager.
+
+Basically when the left mouse button is held down and dragged over Units that are Owned,
+they should be selected with a light green highlight or outline.
+
+Then that will allow different commands to be given,
+
+such as a basic one of right click being able to move that unit to the location that you have right clicked.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 Unit Actions List

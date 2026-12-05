@@ -766,7 +766,7 @@ Attacks:02; Weapon Skill:06; Bow Skill:00; Strength:03; Toughness:B;
 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 Dragons
 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
-Alignment: Varies
+Alignment: Independent
 +---------------------------------------------------------------------------------------+
 For indeed Dragons are inclined to exhibit distinctive features, and
 may even be subject to Chaotic Attributes. 
@@ -775,6 +775,9 @@ characters with a Leadership and Mastery Level for Magic.
 Most Dragons, however, are dull - some are
 distinctly Stupid. 
 Within the mass of Dragons can be distinguished 7 main types.
+All Dragons are large and impressive beasts and accordingly cause Fear within 15" and Terror in
+units they are attacking. All Dragons have Night Vision upto 16". They themselves are only subject to
+Fear and Terror induced by a God or Great Demon.
 +---------------------------------------------------------------------------------------+
 
 +=======================================================================================+
@@ -786,7 +789,7 @@ Attacks:04; Weapon Skill:07; Bow Skill:06; Strength:06; Toughness:F;
 +---------------------------------------------------------------------------------------+
 Fire Breath - template of 4x2, throw to hit all figures within this area once, range 24in.
 Intelligent
-+2 Initiative
++2 Initiative needs to be added.
 Wizards with Mastery Level 1 and 3 Spells
 +---------------------------------------------------------------------------------------+
 
@@ -799,7 +802,7 @@ Wounds:08/08; Move:05; Armored Move:05; Initiative:05;
 Attacks:05; Weapon Skill:05; Bow Skill:05; Strength:05; Toughness:F;
 +---------------------------------------------------------------------------------------+
 Intelligent
-+1 Initiative
++1 Initiative needs to be added.
 Wizard with Matery Level 1 and 3 Spells
 Fire Breath - template of 4x2, throw to hit all figures within this area once, range 24in.
 +---------------------------------------------------------------------------------------+
@@ -812,27 +815,216 @@ Wounds:10/10; Move:10; Armored Move:10; Initiative:03;
 Attacks:04; Weapon Skill:06; Bow Skill:06; Strength:06; Toughness:F;
 +---------------------------------------------------------------------------------------+
 Intelligent
-+1 Initiative
++1 Initiative needs to be added.
 Wizard with Matery Level 2 and 3 Spells at level 1 and 3 spells at level 2.
 Acid Breath - template of 4x2, All within area affected. Regenerating creaturse so attacked may not attempt to regenerate and removed
 as dead. Range is 24in.
 +---------------------------------------------------------------------------------------+
 
-
 +=======================================================================================+
-Black Dragon
+Green Dragon
 +=======================================================================================+
-Wounds:10/10; Move:10; Armored Move:10; Initiative:03; 
+Wounds:10/10; Move:09; Armored Move:09; Initiative:03; 
 +---------------------------------------------------------------------------------------+
-Attacks:04; Weapon Skill:06; Bow Skill:06; Strength:06; Toughness:F;
+Attacks:04; Weapon Skill:08; Bow Skill:08; Strength:06; Toughness:F;
 +---------------------------------------------------------------------------------------+
 Intelligent
-+1 Initiative
-Wizard with Matery Level 2 and 3 Spells at level 1 and 3 spells at level 2.
-Acid Breath - template of 4x2, All within area affected. Regenerating creaturse so attacked may not attempt to regenerate and removed
-as dead. Range is 24in.
++1 Initiative needs to be added.
+Wizard with Mastery Level 1 and 1 Spell
+Poison Breath - Template of 4x2in. Range of 6in. All creatures within template must save against Poison or die.
 +---------------------------------------------------------------------------------------+
 
++=======================================================================================+
+Ice Dragon
++=======================================================================================+
+Wounds:10/10; Move:06; Armored Move:06; Initiative:02; 
++---------------------------------------------------------------------------------------+
+Attacks:05; Weapon Skill:06; Bow Skill:05; Strength:06; Toughness:F;
++---------------------------------------------------------------------------------------+
+Intelligent
++1 Initiative needs to be added.
+Wizard with Mastery Level 1 and 3 Spells
+Ice Breath - Template of 4x2in. Saving Throw is same as Poison, but they are frozen to death instead.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Gold Dragon
++=======================================================================================+
+Wounds:12/12; Move:10; Armored Move:10; Initiative:05; 
++---------------------------------------------------------------------------------------+
+Attacks:06; Weapon Skill:08; Bow Skill:08; Strength:06; Toughness:F;
++---------------------------------------------------------------------------------------+
+Intelligent
+Wizard with Mastery Level 1 and 6 spells.
+Mastery Level 2 with 6 Spells.
+Poison Breath - Template of 4x2in. Range of 6in. All creatures within template must save against Poison or die.
+Fire Breath - template of 4x2, throw to hit all figures within this area once, range 24in.
++---------------------------------------------------------------------------------------+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Wyverns
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Independent
++---------------------------------------------------------------------------------------+
+Wyvern are smaller and more stupid relatives of the Dragon, found amongst rocky cliffs, mountains
+and barren wastelands Wyvern are ferocious in attack and determined in defence.
+All hits caused by Wyvern must save against Poison or die. Cause Fear in units of Man sized or
+smaller creatures.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Wyvern
++=======================================================================================+
+Wounds:06/06; Move:04; Armored Move:04; Initiative:02; 
++---------------------------------------------------------------------------------------+
+Attacks:03; Weapon Skill:05; Bow Skill:00; Strength:05; Toughness:E;
++---------------------------------------------------------------------------------------+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Chimeras
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
+This multi-headed monster is a true creature of Chaos - as such they can be subject to Chaotic
+Attributes and have ancillary horns, tails and wings as well as a variety of heads. The most common
+variation is of triple headed form - Goat, Dragon and Lion. In combat each head fights seperately. The
+Dragon head may breath fire as a Fire Dragon, the Goat head causes Poisonous hits. Chimera cause
+Fear in units of Men-sized or smaller creatures.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Goat Headed Chimera
++=======================================================================================+
+Wounds:07/07; Move:05; Armored Move:XX; Initiative:01; 
++---------------------------------------------------------------------------------------+
+Attacks:02; Weapon Skill:04; Bow Skill:00; Strength:05; Toughness:E;
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Lion Headed Chimera
++=======================================================================================+
+Wounds:07/07; Move:05; Armored Move:XX; Initiative:03; 
++---------------------------------------------------------------------------------------+
+Attacks:02; Weapon Skill:04; Bow Skill:06; Strength:05; Toughness:E;
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Dragon Headed Chimera
++=======================================================================================+
+Wounds:07/07; Move:05; Armored Move:XX; Initiative:06; 
++---------------------------------------------------------------------------------------+
+Attacks:02; Weapon Skill:04; Bow Skill:06; Strength:06; Toughness:E;
++---------------------------------------------------------------------------------------+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Hippogriffs
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Good
++---------------------------------------------------------------------------------------+
+Whilst a creature of Chaos the Hippogriff is a noble and loyal beast, only the purest of Heroes
+could hope to win the loyalty of these creatures. They may be ridden and driven to war by such
+characters, but more normally the Hippogriff is found high upon mountains where it will defend its
+nesting grounds most vigorously.Hippogriffs cause Fear in units of Man-size or smaller creatures.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Hippogriff
++=======================================================================================+
+Wounds:04/04; Move:08; Armored Move:08; Initiative:08; 
++---------------------------------------------------------------------------------------+
+Attacks:05; Weapon Skill:03; Bow Skill:00; Strength:03; Toughness:D;
++---------------------------------------------------------------------------------------+
+SPECIAL ABILITIES
++---------------------------------------------------------------------------------------+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Griffons
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
+Another creature of Chaos the Griffon is half Lion half Eagle, winged and ferocious. The Griffon is a
+fierce hunter of living creatures and adults are totally untamable although they may sometimes be
+captured and subdued as youngsters.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Griffon
++=======================================================================================+
+Wounds:06/06; Move:08; Armored Move:08; Initiative:06; 
++---------------------------------------------------------------------------------------+
+Attacks:04; Weapon Skill:05; Bow Skill:00; Strength:04; Toughness:D;
++---------------------------------------------------------------------------------------+
+Causes Fear in Regiments of Man-Sized or smaller Regiments
++---------------------------------------------------------------------------------------+
+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Centaurs
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Good
++---------------------------------------------------------------------------------------+
+The Centaur is another Chaos creature a synsthesis of Man and Horse. They sometimes have
+Chaotic Attributes and can be, although are not always, very Intelligent. Centaurs can be Heroes or
+Wizards.
+Centaurs are rarely evil, most are englightened and cultured with a fitting disposition.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Centaur
++=======================================================================================+
+Wounds:02/02; Move:08; Armored Move:08; Initiative:03; 
++---------------------------------------------------------------------------------------+
+Attacks:02; Weapon Skill:03; Bow Skill:04; Strength:03; Toughness:C;
++---------------------------------------------------------------------------------------+
+SPECIAL ABILITIES
++---------------------------------------------------------------------------------------+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Jabberwocks
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
+The Jabberwock is a beast of which careful adventurers had best beware!  This is a chaotic demon
+which inhabits anywhere dark, although dark, cold and slimey is preferred. The Jabberwock attacks on
+sight with a ferocity tempered only by a full stomach. A hungry Jabberwock exhibits a luminescent
+quality which illuminates an area upto 6" radius around the creature, making Jabberwocks easy to see.
+Unfortunately the mere sight of a Jabberwock causes victims to freeze with fear -test as follows.
+Throw a D6 whenever a Jabberwock is visible within 15".
+
+          1-2     May not move this turn. Must Save against Poison or die.
+          3-4     May not move this turn.
+          5-6     May move...but only away from the Jabberwock.
+
+Jabberwocks are not intelligent creatures and are often overcome by bouts of confusion. They are
+easily outwitted - but not subject to rational argument. Jabberwocky suffer from Stupidity. They have
+the capacity to Regenerate. The Jabberwocks main attack is by tooth and claw. 50% of all hits are
+Poison. Although they have wings Jabberwocks are flightless.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Jabberwock
++=======================================================================================+
+Wounds:08/08; Move:06; Armored Move:06; Initiative:01; 
++---------------------------------------------------------------------------------------+
+Attacks:08; Weapon Skill:08; Bow Skill:00; Strength:04; Toughness:E;
++---------------------------------------------------------------------------------------+
 
 
 

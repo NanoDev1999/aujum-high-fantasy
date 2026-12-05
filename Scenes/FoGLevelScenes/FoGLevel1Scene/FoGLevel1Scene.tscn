@@ -6,14 +6,15 @@
 [ext_resource type="PackedScene" uid="uid://c0a0yn57obdaw" path="res://Assets/Models/QuiverTree01/quiver_tree_01_1k.gltf" id="3_ah8lo"]
 [ext_resource type="PackedScene" uid="uid://d4fpgdq6jcc4u" path="res://Assets/Models/LowPolyZiggurat/ziggurat.glb" id="4_w2bg7"]
 [ext_resource type="PackedScene" uid="uid://bx3w832r8di81" path="res://Assets/ModelsCharacters/PuglinBestiaryDMK/Puglin.glb" id="5_yxrjo"]
-[ext_resource type="PackedScene" uid="uid://dq4s2we2ka41" path="res://Assets/ModelsCharacters/ImpBestiaryDMK/ImpBestiaryDMK.tscn" id="6_nm0eg"]
 [ext_resource type="Script" uid="uid://cg2ba2gt4cues" path="res://Code/Scripts/Camera/RTSCameraScript.cs" id="7_rtscam"]
+[ext_resource type="PackedScene" uid="uid://b5ac5hkl0mdjh" path="res://Scenes/UnitTypeScenes/GoblinScenes/RedGoblinScene.tscn" id="8_hutky"]
+[ext_resource type="Script" uid="uid://cpeh5ep3g1ggd" path="res://Code/Scripts/Unit/UnitSelectionManager.cs" id="9_selmgr"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_sky"]
 sky_top_color = Color(0.25, 0.45, 0.78, 1)
 sky_horizon_color = Color(0.68, 0.78, 0.88, 1)
-ground_horizon_color = Color(0.68, 0.78, 0.88, 1)
 ground_bottom_color = Color(0.28, 0.27, 0.24, 1)
+ground_horizon_color = Color(0.68, 0.78, 0.88, 1)
 sun_angle_max = 25.0
 
 [sub_resource type="Sky" id="Sky_main"]
@@ -25,6 +26,14 @@ sky = SubResource("Sky_main")
 ambient_light_source = 3
 tonemap_mode = 3
 glow_enabled = true
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_selectionbox"]
+bg_color = Color(0.5, 1, 0.5, 0.15)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.5, 1, 0.5, 0.9)
 
 [node name="FoGLevel1Scene" type="Node3D" unique_id=1550410458]
 script = ExtResource("1_hutky")
@@ -81,9 +90,6 @@ transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, -513
 [node name="Puglin" parent="." unique_id=248115422 instance=ExtResource("5_yxrjo")]
 transform = Transform3D(0.45013273, 0, 0.8929616, 0, 1, 0, -0.8929616, 0, 0.45013273, -515.2777, 0, 531.47046)
 
-[node name="Imp" parent="." unique_id=1999582003 instance=ExtResource("6_nm0eg")]
-transform = Transform3D(0.90052295, 0, -0.43480867, 0, 1, 0, 0.43480867, 0, 0.90052295, -509.2933, 0.03183055, 531.47046)
-
 [node name="RTSCameraRig" type="Node3D" parent="." unique_id=1704531819]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -512, 0, 512)
 script = ExtResource("7_rtscam")
@@ -91,12 +97,28 @@ script = ExtResource("7_rtscam")
 [node name="Camera3D" type="Camera3D" parent="RTSCameraRig" unique_id=662289830]
 current = true
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1801490439]
 environment = SubResource("Environment_main")
 
-[node name="SunDirectionalLight3D" type="DirectionalLight3D" parent="."]
+[node name="SunDirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1015040144]
 transform = Transform3D(0.8191521, -0.4388, 0.3682, 0, 0.64278764, 0.76604444, -0.57357645, -0.62747, 0.52651, -512, 80, 512)
 light_color = Color(1, 0.95, 0.86, 1)
 light_energy = 1.3
 shadow_enabled = true
 directional_shadow_max_distance = 400.0
+
+[node name="RedGoblinScene" parent="." unique_id=926327299 instance=ExtResource("8_hutky")]
+transform = Transform3D(0.9005229, 0, -0.43480864, 0, 1, 0, 0.43480864, 0, 0.9005229, -510.11002, 0.03183055, 531.47046)
+
+[node name="RedGoblinScene2" parent="." unique_id=2058370136 instance=ExtResource("8_hutky")]
+transform = Transform3D(0.9005229, 0, -0.43480864, 0, 1, 0, 0.43480864, 0, 0.9005229, -507.5, 0.03183055, 531.47046)
+
+[node name="UnitSelectionManager" type="Node" parent="." unique_id=1426185611]
+script = ExtResource("9_selmgr")
+
+[node name="SelectionCanvasLayer" type="CanvasLayer" parent="UnitSelectionManager" unique_id=654808367]
+
+[node name="SelectionBoxPanel" type="Panel" parent="UnitSelectionManager/SelectionCanvasLayer" unique_id=1645873884]
+visible = false
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_selectionbox")
