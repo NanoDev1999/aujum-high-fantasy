@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cmpvgp4w7gvqh"]
+
+[ext_resource type="Script" path="res://Code/Scripts/Unit/UnitSelectionManager.cs" id="1_selmgr"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_selectionbox"]
+bg_color = Color(0.5, 1, 0.5, 0.15)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.5, 1, 0.5, 0.9)
+
+[node name="UnitSelectionManagerScene" type="Node2D" unique_id=69558959]
+script = ExtResource("1_selmgr")
+
+[node name="SelectionCanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="SelectionBoxPanel" type="Panel" parent="SelectionCanvasLayer"]
+visible = false
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_selectionbox")

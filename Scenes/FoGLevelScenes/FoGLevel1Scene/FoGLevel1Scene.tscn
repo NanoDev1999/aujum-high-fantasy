@@ -8,7 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://bx3w832r8di81" path="res://Assets/ModelsCharacters/PuglinBestiaryDMK/Puglin.glb" id="5_yxrjo"]
 [ext_resource type="Script" uid="uid://cg2ba2gt4cues" path="res://Code/Scripts/Camera/RTSCameraScript.cs" id="7_rtscam"]
 [ext_resource type="PackedScene" uid="uid://b5ac5hkl0mdjh" path="res://Scenes/UnitTypeScenes/GoblinScenes/RedGoblinScene.tscn" id="8_hutky"]
-[ext_resource type="Script" uid="uid://cpeh5ep3g1ggd" path="res://Code/Scripts/Unit/UnitSelectionManager.cs" id="9_selmgr"]
+[ext_resource type="PackedScene" uid="uid://cmpvgp4w7gvqh" path="res://Scenes/UnitSelectionManagerScene/UnitSelectionManagerScene.tscn" id="9_selmgrscene"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_sky"]
 sky_top_color = Color(0.25, 0.45, 0.78, 1)
@@ -26,14 +26,6 @@ sky = SubResource("Sky_main")
 ambient_light_source = 3
 tonemap_mode = 3
 glow_enabled = true
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_selectionbox"]
-bg_color = Color(0.5, 1, 0.5, 0.15)
-border_width_left = 2
-border_width_top = 2
-border_width_right = 2
-border_width_bottom = 2
-border_color = Color(0.5, 1, 0.5, 0.9)
 
 [node name="FoGLevel1Scene" type="Node3D" unique_id=1550410458]
 script = ExtResource("1_hutky")
@@ -113,12 +105,4 @@ transform = Transform3D(0.9005229, 0, -0.43480864, 0, 1, 0, 0.43480864, 0, 0.900
 [node name="RedGoblinScene2" parent="." unique_id=2058370136 instance=ExtResource("8_hutky")]
 transform = Transform3D(0.9005229, 0, -0.43480864, 0, 1, 0, 0.43480864, 0, 0.9005229, -507.5, 0.03183055, 531.47046)
 
-[node name="UnitSelectionManager" type="Node" parent="." unique_id=1426185611]
-script = ExtResource("9_selmgr")
-
-[node name="SelectionCanvasLayer" type="CanvasLayer" parent="UnitSelectionManager" unique_id=654808367]
-
-[node name="SelectionBoxPanel" type="Panel" parent="UnitSelectionManager/SelectionCanvasLayer" unique_id=1645873884]
-visible = false
-mouse_filter = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_selectionbox")
+[node name="UnitSelectionManagerScene" parent="." unique_id=1070671036 instance=ExtResource("9_selmgrscene")]

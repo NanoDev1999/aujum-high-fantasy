@@ -17,10 +17,13 @@ opencode.ai
 
 AI - Locally Ran:
 https://github.com/Niko1221/Strata
+https://github.com/rehan-remade/universal-modder
 
 
 
 
+reverse engineering:
+https://github.com/morluto/rea
 
 
 
@@ -31,8 +34,8 @@ https://github.com/Leonxlnx/earshot
 
 
 
-
-
+Hair:
+https://hyzcluster.github.io/HairDeck/
 
 
 
@@ -69,6 +72,9 @@ https://rigbake.com/tools/auto-rig/
 
 
 Assets
+
+
+https://www.reddit.com/r/aigamedev/comments/1yep6r6/opensourced_my_100_local_2d_game_asset_studio_mit/
 
 https://quixel.com/
 
