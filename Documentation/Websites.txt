@@ -65,7 +65,8 @@ https://rigbake.com/tools/auto-rig/
 
 
 
-
+TTS:
+https://huggingface.co/BreezeBlue/Breeze-TTS-2
 
 
 
@@ -78,7 +79,7 @@ https://www.reddit.com/r/aigamedev/comments/1yep6r6/opensourced_my_100_local_2d_
 
 https://quixel.com/
 
-
+https://hy3d.tencent.ai/
 
 
 https://www.materialmaker.org/
@@ -135,3 +136,21 @@ https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/tr
 
 databases:
 https://spacetimedb.com/
+
+
+
+
+
+
+AI NPCs:
+
+https://www.youtube.com/watch?v=EOfm3h4xYU8
+
+
+
+easy pixel art:
+https://huggingface.co/spaces/cfahlgren1/slack-moji
+
+
+MCP:
+https://github.com/zereight/gitlab-mcp

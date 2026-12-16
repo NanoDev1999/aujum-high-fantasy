@@ -1032,6 +1032,594 @@ Attacks:08; Weapon Skill:08; Bow Skill:00; Strength:04; Toughness:E;
 
 
 
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Treemen
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Good
++---------------------------------------------------------------------------------------+
+Treemen are the forms of lesser spirits given living form as the guardians of trees and woods. 
+These creatures are not normally aggressive and prefer to live solitary lives amongst their woods and forests. 
+They dislike Orcs and Goblins but cannot be said to actually Hate them - Treemen are far to slow and calculating to Hate anyone.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Treeman
++=======================================================================================+
+Wounds:06/06; Move:08; Armored Move:08; Initiative:02; 
++---------------------------------------------------------------------------------------+
+Attacks:04; Weapon Skill:08; Bow Skill:00; Strength:05; Toughness:F;
++---------------------------------------------------------------------------------------+
+
+
+
+
+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Eagles
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Independent
++---------------------------------------------------------------------------------------+
+Eagles are large and fearsome birds, good by nature but powerful and unforgiving enemies. 
+They are strong flyers but slow on the ground, hence their rather small ground move. 
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Eagle
++=======================================================================================+
+Wounds:03/03; Move:02; Armored Move:02; Initiative:05; 
++---------------------------------------------------------------------------------------+
+Attacks:02; Weapon Skill:07; Bow Skill:00; Strength:04; Toughness:C;
++---------------------------------------------------------------------------------------+
+Cause Fear in Regiments of Man Sized or Smaller Creatures they target.
++---------------------------------------------------------------------------------------+
+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Giant Frogs
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Independent
++---------------------------------------------------------------------------------------+
+Giant Frogs live in swampy ground, amongst ponds and wooded areas. 
+They can attack with their long sticky tongues - even from a submerged position -picking off unwary stragglers and swallowing them whole. 
+Victims hit are drawn towards the Frogs mouth and swallowed unless they can save. 
+Dice as follows. Roll a D6. Add 1 per Strength Grade of victim. 
+Scores of 5 or more Save - scores of less are swallowed and killed. 
+Giant Frogs cannot swallow victims larger than Men. The range of the tongue is 6in.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Giant Frog
++=======================================================================================+
+Wounds:03/XX; Move:03; Armored Move:02; Initiative:05; 
++---------------------------------------------------------------------------------------+
+Attacks:01; Weapon Skill:01; Bow Skill:00; Strength:03; Toughness:B;
++---------------------------------------------------------------------------------------+
+
+
+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Giant Rats
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Independent
++---------------------------------------------------------------------------------------+
+Giant Rats are loathsome and dirty creatures. 
+They live underground or amongst ruins and decay. 
+Giant rats attack by bite and hits must save against poison 25% of the time.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Giant Rat
++=======================================================================================+
+Wounds:01/01; Move:06; Armored Move:06; Initiative:03; 
++---------------------------------------------------------------------------------------+
+Attacks:01; Weapon Skill:02; Bow Skill:00; Strength:01; Toughness:B;
++---------------------------------------------------------------------------------------+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Winged Serpents
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Independent
++---------------------------------------------------------------------------------------+
+The Winged Serpent is both intelligent and magical. 
+They are rarely encountered at all but are not themselves evil and may even help lone travellers or adventurers. 
+There is a 75% chance that any Winged Serpent encountered will be a Wizard with a Mastery Level of 1 and 1-6 randomly generated spells. 
+There is then a further 25% chance that Winged Serpent Wizards will have a Mastery Level of 2 with 1-3 extra randomly generated Level 2 spells. 
+Attack is by biting and all hits are Poisonous.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Winged Serpent
++=======================================================================================+
+Wounds:03/03; Move:02; Armored Move:02; Initiative:06; 
++---------------------------------------------------------------------------------------+
+Attacks:03; Weapon Skill:06; Bow Skill:00; Strength:03; Toughness:D;
++---------------------------------------------------------------------------------------+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Manticores
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
+The Manticore is a strange and magical creature, intelligent, chaotic and unpredictably violent. 
+They usually avoid contact of any kind but can be enslaved by magical means. 
+They attack in combat using their Lion claws and can 'fire' their iron tail spikes upto 8in 
+these are usually poisoned. Only one such volley can be fired each move.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Manticore
++=======================================================================================+
+Wounds:07/07; Move:05; Armored Move:05; Initiative:04; 
++---------------------------------------------------------------------------------------+
+Attacks:03; Weapon Skill:06; Bow Skill:04; Strength:05; Toughness:E;
++---------------------------------------------------------------------------------------+
+Wizard with three 1st level spells.
++---------------------------------------------------------------------------------------+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Serpent Crawlers
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Independent
++---------------------------------------------------------------------------------------+
+The origins of this half human, half serpent, are obscure - 
+they have magical associations and are most commonly found singly as the guardians of treasure or religious temples.
+The Serpent Crawler is unusual in that it is immune to Fear and Poison no matter what the cause. 
+They never test for Psychological or Morale reaction at all. 
+They are also allowed a Saving Throw as if wearing Full Plate armour as their skins are magically toughened and iron scaled. 
+Fire damage has only ½ effect against them, acid no effect at all.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Serpent Crawler
++=======================================================================================+
+Wounds:02/02; Move:03; Armored Move:03; Initiative:04; 
++---------------------------------------------------------------------------------------+
+Attacks:02; Weapon Skill:03; Bow Skill:03; Strength:02; Toughness:C;
++---------------------------------------------------------------------------------------+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Winged Panthers
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Independent
++---------------------------------------------------------------------------------------+
+This is another magical creature - a hybrid of Panther and flying beast. 
+They live in the same sort of jungle environment as normal Panthers and they may interbreed. 
+Winged Panthers are more intelligent than normal animals and are not subject to Stupidity - they often have the power of speech (50%), 
+and may even be Wizards (10% of Speaking Panthers) with a Mastery Level of 1 and 1-3 random spells. 
+They are proud, independant creatures but not evil.
+Flying Attacks cause fear.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Winged Panther
++=======================================================================================+
+Wounds:04/04; Move:08; Armored Move:08; Initiative:06; 
++---------------------------------------------------------------------------------------+
+Attacks:03; Weapon Skill:08; Bow Skill:00; Strength:03; Toughness:C;
++---------------------------------------------------------------------------------------+
+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Carnivorous Birds
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Independent
++---------------------------------------------------------------------------------------+
+The Carnivorous bird is a plains dweller after the manner of Ostriches and other large flightless birds. 
+However it is far larger, often as tall as 6' from the ground, and is a fierce carnivore. 
+The Bird attacks by means of it's powerful legs and hooked beak. 
+Being an animal the creature is subject to Stupidity.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Carnivorous Bird
++=======================================================================================+
+Wounds:02/02; Move:06; Armored Move:06; Initiative:01; 
++---------------------------------------------------------------------------------------+
+Attacks:01; Weapon Skill:03; Bow Skill:00; Strength:03; Toughness:C;
++---------------------------------------------------------------------------------------+
+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Harpies
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
+Harpies have the lower body and wings of a large bird of prey and the upper torso of a human female. 
+They have limited intelligence and bestial cunning - as well as carnivorous appetites. 
+They make and use no tools and shun the company of Intelligent creatures acting independently and to their own purposes.
+Flying Attacks cause fear.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Harpy
++=======================================================================================+
+Wounds:02/02; Move:04; Armored Move:04; Initiative:02; 
++---------------------------------------------------------------------------------------+
+Attacks:01; Weapon Skill:04; Bow Skill:00; Strength:03; Toughness:C;
++---------------------------------------------------------------------------------------+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Wolves
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
+Apart from the normal pack wolf there are other larger and semi-intelligent kinds of Wolf. 
+These 'Giant Wolves' are evil and cruel animals, who may have the power of speech. 
+They are often found with Goblins, and even allow Goblins to ride them into battle upon their backs - 
+where this is the case both the rider and wolf are allowed a blow each as the wolf can 
+bite with it's jaws whilst the rider attacks as normal.
+When being ridden the wolf will be killed if the rider is killed as normal -
+although the rider will of course benefit from the additional Saving Throw modifier of +1.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Pack Wolf
++=======================================================================================+
+Wounds:01/XX; Move:09; Armored Move:09; Initiative:02; 
++---------------------------------------------------------------------------------------+
+Attacks:01; Weapon Skill:03; Bow Skill:00; Strength:02; Toughness:B;
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Giant Wolf
++=======================================================================================+
+Wounds:01/01; Move:09; Armored Move:09; Initiative:03; 
++---------------------------------------------------------------------------------------+
+Attacks:01; Weapon Skill:04; Bow Skill:00; Strength:03; Toughness:C;
++---------------------------------------------------------------------------------------+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Giant Riding Reptiles
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
+Many of Citadel's personality figures are mounted on a giant riding reptile, usually with wings. For instance the 
+'Wraith mounted on Winged Reptile'. Rather than deal with each of these individually they are all covered by this section. 
+All Giant Riding Reptiles cause Fear within 8in. and Terror in any units they attack. 
+Because these creatures are so huge they are treated differently to normal cavalry in combat. 
+Normally with horse etc the opponent only has to kill the rider to kill the horse. 
+But when attacking a Giant Riding Reptile count all hits against the creature. When the creature is killed then the rider is 
+'dismounted' and may be attacked on foot, but the rider cannot be attacked whilst the creature is still alive. 
+The rider may attack normally, so both creature and rider fight in combat.
+The creature does not get any Saving Throw for being mounted.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Giant Riding Reptile
++=======================================================================================+
+Wounds:06/06; Move:08; Armored Move:08; Initiative:03; 
++---------------------------------------------------------------------------------------+
+Attacks:03; Weapon Skill:03; Bow Skill:00; Strength:05; Toughness:E;
++---------------------------------------------------------------------------------------+
+
+
+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Giant Spiders
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
+Obviously there are many kinds of giant insect - similar in appearance and habits to their normal sized relatives but bigger! 
+By far the most common, and by far the most feared, are giant spiders. Spiders can live a long time, often for many hundreds of years. 
+Over the centuries Spiders can grow to immense sizes, so the size and ferocity are to some extent variable. Spiders often live in a communal fashion, 
+usually amongst dark woods or old ruins. They are intelligent creatures and can communicate with each other in a hissing sibilant language - 
+weary adventurers should keep an ear out when passing through places known to be haunted by spiders. Spiders are carnivorous and particularly fond of fresh meat.
+The bite of a giant spider is Poisonous. The giant spider spins webs between tree trunks or pillars. 
+There is a 5% chance per turn of any creature passing through a spider den of becoming ensnared in the web. Once entrapped there is a 
+10% chance per move of breaking free - if the victim does not escape within 3 turns then he becomes exhausted and incapable of escaping or resisting attack. 
+At night, when the web strands are almost invisible, the % chance of being ensnared goes up to 10% per turn. An Enchanted weapon with powers over Undead, 
+Demonic and God types can be used to cut through webs - increasing the chances of getting free from 10 to 50% per move. Normal weapons just get tangled up.
+All insects cause Fear in Men, Halflings and Elves, Fire causes Fear in all insects.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Giant Spider
++=======================================================================================+
+Wounds:04/04; Move:05; Armored Move:05; Initiative:01; 
++---------------------------------------------------------------------------------------+
+Attacks:02; Weapon Skill:03; Bow Skill:00; Strength:04; Toughness:C;
++---------------------------------------------------------------------------------------+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Giant Beetles
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
+Beetles are less intelligent than spiders. In fact beetles are very, very stupid creatures indeed! 
+The small round 'Carrion Beetle' feeds on dead and rotting flesh, which they locate by an incredible sense of smell. 
+They are passive creatures but if disturbed will squirt a disgusting, slimey and offensive liquid from a special gland in the abdomen. 
+This can cause blindness for 1-6 moves if it gets in the victims eyes (15%). 
+The larger 'Giant Weevil' eats only seeds and wood pulp - which, although inoffensive in itself, can seriously weaken wooden buildings. 
+When giant Weevils are encountered the surrounding building or woodland will always be in an unstable state. 
+Doors will be half eaten and lying ajar, wooden roof supports will fall down upon entering rooms (50%). 
+There is a 50% chance an adventurer will be hit by falling masonry (minus his Cool score as a %). 
+Falling masonry causes 1 Strength 1 Hit. Weevils will defend themselves if attacked. The 'Stag Beetle' is the largest giant beetle, and by far the most dangerous. 
+They are carnivors who will prey with equal indifference on any living creature. They attack with their giant mandibles which are Poisoned. 
+Once a Stag beetle has killed it's victim it will retire to it's underground lair and devour the corpse. 
+All beetles are subject to Stupidity.
+All insects cause Fear in Men, Halflings and Elves, Fire causes Fear in all insects.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Carrion Beetle
++=======================================================================================+
+Wounds:01/01; Move:04; Armored Move:04; Initiative:01; 
++---------------------------------------------------------------------------------------+
+Attacks:01; Weapon Skill:03; Bow Skill:03; Strength:01; Toughness:A;
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Weevil Beetle
++=======================================================================================+
+Wounds:02/02; Move:04; Armored Move:04; Initiative:01; 
++---------------------------------------------------------------------------------------+
+Attacks:01; Weapon Skill:03; Bow Skill:00; Strength:02; Toughness:B;
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Stag Beetle
++=======================================================================================+
+Wounds:02/02; Move:04; Armored Move:04; Initiative:01; 
++---------------------------------------------------------------------------------------+
+Attacks:02; Weapon Skill:03; Bow Skill:00; Strength:02; Toughness:C;
++---------------------------------------------------------------------------------------+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Giant Scorpions
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
+The Giant Scorpion is not strictly an insect, but is similar in behaviour and habits. 
+The creature is subject to Stupidity and motivated only by food. Scorpion are strictly territorial and 
+will attack and kill rivals encroaching upon their 'patch'. They will eat any live food, attacking with their Poisonous stinging tail, 
+killing and eating the victim on the spot. Even if not hungry they will usually attack and kill passers by just to maintain their territory.
+All insects cause Fear in Men, Halflings and Elves, Fire causes Fear in all insects.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Giant Scorpion
++=======================================================================================+
+Wounds:02/02; Move:05; Armored Move:04; Initiative:01; 
++---------------------------------------------------------------------------------------+
+Attacks:02; Weapon Skill:03; Bow Skill:00; Strength:02; Toughness:C;
++---------------------------------------------------------------------------------------+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1.WERETIGER
+Werecreatures are humans with the abiltiy to attain animal or quasi-bestial forms.
+Werecreatures can change shape at will once per turn.
+The weretiger is a commmon oriental form of Lycanthropy, as skin changing is often called.
+Weretigers may assume Tiger, Human or half man, half Tiger form.
+In Tiger form they are subject to Stupidity.
+In Wereform they lose any associated magic powers, although can still be considered Wizards, but unable to cast it.
+
+
+
+
+2.WERERAT
+Werecreatures are humans with the abiltiy to attain animal or quasi-bestial forms.
+Werecreatures can change shape at will once per turn.
+Wererat are evil and often found in packs preying on lone travellers and small parties.
+They may adopt Giant Rat or half man, half rat form.
+Wererats may call and control up to 6  of Giant Rats each, once per turn. 
+Hits are Poison. 
+
+
+
+
+
+3.Werewolf
+Werecreatures are humans with the abiltiy to attain animal or quasi-bestial forms.
+Werecreatures can change shape at will once per turn.
+The Werewolf is the commonest European form of Werecreature. 
+They may change into Giant Wolf, Human or half man, half wolf form. 
+When Wolves they are subject to Stupidity but can call, control and
+lead up to 6 Giant Wolves. 
+In Wereform they lose any associated magic powers, although can still be considered Wizards, but unable to cast it.
+
+
+
+
+
+4.WEREBOAR
+Werecreatures are humans with the abiltiy to attain animal or quasi-bestial forms.
+Werecreatures can change shape at will once per turn.
+Tribal and aggressive, Wereboars inhabit dark woods and forests.
+Humans that turn into Wereboars, gain the ability to use magic with 3 Spells of Mastery Level 1,
+but can only use this in Human Form
+In Boar form they are subject to **Stupidity**.
+In Wereform they lose any associated magic powers, although can still be considered Wizards, but unable to cast it.
+
+
+
+
+
+5.WEREBEAR
+Werecreatures are humans with the abiltiy to attain animal or quasi-bestial forms.
+Werecreatures can change shape at will once per turn.
+Werebears are reasonably friendly, if a little bad tempered.
+They **HATE** Orcs and Goblins.
+Werebears are subject to Frenzy.
+
+
+
+
+
+
+
+
+
+
+UNDEAD
+Undead creatures have no real living form but exist as disembodied wills.
+Often only the smallest part of the life force remains and the undead creature is nothing more than a mindless automaton.
+Undead are immune to all Psychological and Morale reactions, so they need never test against Fear or other mental effects.
+
+
+
+
+1.SKELETONS
+Undead creatures have no real living form but exist as disembodied wills.
+Often only the smallest part of the life force remains and the undead creature is nothing more than a mindless automaton.
+Undead are immune to all Psychological and Morale reactions, so they need never test against Fear or other mental effects.
+Skeletons cause Fear in all living creatures within 6in.
+They cause Terror in human units they are fighting.
+Must be controlled by a friendly Wizard appointed as a Necromancer or Summoner for the purpose or an Undead Champion, a powerful undead, for instance a Liche Lord.
+Controllers must remain within 12in of the unit, and if he dies or leaves his area of command the unit is instantly destroyed.
+
+
+
+
+
+
+
+
+2.ZOMBIE
+Undead creatures have no real living form but exist as disembodied wills.
+Often only the smallest part of the life force remains and the undead creature is nothing more than a mindless automaton.
+Undead are immune to all Psychological and Morale reactions, so they need never test against Fear or other mental effects.
+Zombies cause **Fear** in all living creatures they attack.
+Must be controlled by a friendly Wizard appointed as a Necromancer or Summoner for the purpose or an Undead Champion, a powerful undead, for instance a Liche Lord.
+Controllers must remain within 12in of the unit, and if he dies or leaves his area of command the unit is instantly destroyed.
+They are subject to **Stupidity**.
+
+
+
+3.LICHE
+Undead creatures have no real living form but exist as disembodied wills.
+Often only the smallest part of the life force remains and the undead creature is nothing more than a mindless automaton.
+Undead are immune to all Psychological and Morale reactions, so they need never test against Fear or other mental effects.
+A Liche is an undead form of an evil and degenerate Wizard who has become undead as a result of magical malpractice.
+They cause **Terror** in all living creatures they attack, and **Fear** in all who see them.
+They are usually found singly and may opperate as Undead Champions
+Liche are immune to magic and may cast spells as normal Wizards.
+In combat hits from a Liche cause paralysis against living creatures -save as for Poison.
+Liche are often found as evil army leaders.
+
+
+
+
+4.GHOST
+Ghosts are not normally found fighting on behalf of any side, but may be encountered independently.
+Being etherial they are immune to non-enchanted weapons and magic.
+The sight of a Ghost causes **Fear** in living creatures.
+In combat each hit caused by the Ghost requires the victim to save against **Terror** or die.
+
+
+
+5.GHOUL
+Ghouls are deranged former humans in undead form - they feed off corpses and consequently often live near burial grounds.
+Hits from Ghouls are **Poisoned**.
+
+
+
+6.WRAITH
+A Wraith is an undead spirit such as haunt dark and dismal underground tombs.
+They are dispersed in daylight, becoming utterly powerless.
+Each hit from a Wraith reduces the victim's strength by 1 level.
+Characters reduced to zero levels are killed.
+Wraiths are immune to non-enchanted weaponry.
+They cause **Fear** within all living creatures.
+
+
+7.WIGHT
+A Wight is a very powerful Wraith and is also immune to normal weapons and magic.
+Hits cause reduction of Strength Grade, as for Wraiths, they also disperse in sunlight.
+
+
+
+
+8.MUMMY
+A Mummy is the animated remains of a powerful human - rather like a powerful and well preserved Zombie.
+Mummies cause **Fear** within 10" and **Terror** against combat opponents.
+Mummies are immune to normal weapons and non-fire based magic.
+Fire causes normal damage however.
+
+
+
+9.SPECTRE
+Spectres are the pure spirit remains of long dead men.
+They have the power to cause **Fear** within 15" and **Terror** within 5".
+They are immune to normal weapons and magic.
+Hits from Spectres cause **Paralysis**, which means the victims must save as for poison.
+Failure to save results in the victim becoming rigid and helpless.
+A Cure Light Wounds spell will cure this condition.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
