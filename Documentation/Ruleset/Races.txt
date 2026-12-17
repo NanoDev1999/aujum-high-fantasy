@@ -1301,6 +1301,48 @@ Attacks:01; Weapon Skill:04; Bow Skill:00; Strength:03; Toughness:C;
 
 
 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Tigers
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Neutral
++---------------------------------------------------------------------------------------+
+Tigers are similar to wolves, they cannot be ridden as they are too proud animals.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Tiger
++=======================================================================================+
+Wounds:02/02; Move:09; Armored Move:09; Initiative:06; 
++---------------------------------------------------------------------------------------+
+Attacks:03; Weapon Skill:03; Bow Skill:00; Strength:03; Toughness:D;
++---------------------------------------------------------------------------------------+
+
+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Boars
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
+Boars are similar to wolves, and just as evil. They can frequently be ridden.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Giant Boar
++=======================================================================================+
+Wounds:04/04; Move:08; Armored Move:08; Initiative:03; 
++---------------------------------------------------------------------------------------+
+Attacks:02; Weapon Skill:03; Bow Skill:00; Strength:04; Toughness:D;
++---------------------------------------------------------------------------------------+
+
+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 Giant Riding Reptiles
 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 Alignment: Evil
@@ -1437,32 +1479,64 @@ Attacks:02; Weapon Skill:03; Bow Skill:00; Strength:02; Toughness:C;
 
 
 
-
-
-1.WERETIGER
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+WereTigers
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Neutral
++---------------------------------------------------------------------------------------+
 Werecreatures are humans with the abiltiy to attain animal or quasi-bestial forms.
 Werecreatures can change shape at will once per turn.
 The weretiger is a commmon oriental form of Lycanthropy, as skin changing is often called.
-Weretigers may assume Tiger, Human or half man, half Tiger form.
-In Tiger form they are subject to Stupidity.
+Weretigers are half man half tiger beasts
+WereTigers, while in WereTiger form, can command and lead 2 Tigers
 In Wereform they lose any associated magic powers, although can still be considered Wizards, but unable to cast it.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+WereTiger
++=======================================================================================+
+Wounds:02/02; Move:05; Armored Move:05; Initiative:04; 
++---------------------------------------------------------------------------------------+
+Attacks:02; Weapon Skill:03; Bow Skill:00; Strength:03; Toughness:D;
++---------------------------------------------------------------------------------------+
 
 
 
 
-2.WERERAT
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+WereRats
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
 Werecreatures are humans with the abiltiy to attain animal or quasi-bestial forms.
 Werecreatures can change shape at will once per turn.
 Wererat are evil and often found in packs preying on lone travellers and small parties.
 They may adopt Giant Rat or half man, half rat form.
 Wererats may call and control up to 6  of Giant Rats each, once per turn. 
 Hits are Poison. 
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+WereRat
++=======================================================================================+
+Wounds:01/01; Move:04; Armored Move:04; Initiative:04; 
++---------------------------------------------------------------------------------------+
+Attacks:01; Weapon Skill:03; Bow Skill:00; Strength:02; Toughness:B;
++---------------------------------------------------------------------------------------+
 
 
 
 
 
-3.Werewolf
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+WereWolfs
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
 Werecreatures are humans with the abiltiy to attain animal or quasi-bestial forms.
 Werecreatures can change shape at will once per turn.
 The Werewolf is the commonest European form of Werecreature. 
@@ -1470,12 +1544,25 @@ They may change into Giant Wolf, Human or half man, half wolf form.
 When Wolves they are subject to Stupidity but can call, control and
 lead up to 6 Giant Wolves. 
 In Wereform they lose any associated magic powers, although can still be considered Wizards, but unable to cast it.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+WereWolf
++=======================================================================================+
+Wounds:02/02; Move:05; Armored Move:05; Initiative:03; 
++---------------------------------------------------------------------------------------+
+Attacks:02; Weapon Skill:02; Bow Skill:00; Strength:B; Toughness:B;
++---------------------------------------------------------------------------------------+
 
 
 
 
 
-4.WEREBOAR
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+WereBoars
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
 Werecreatures are humans with the abiltiy to attain animal or quasi-bestial forms.
 Werecreatures can change shape at will once per turn.
 Tribal and aggressive, Wereboars inhabit dark woods and forests.
@@ -1483,17 +1570,39 @@ Humans that turn into Wereboars, gain the ability to use magic with 3 Spells of 
 but can only use this in Human Form
 In Boar form they are subject to **Stupidity**.
 In Wereform they lose any associated magic powers, although can still be considered Wizards, but unable to cast it.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+WereBoar
++=======================================================================================+
+Wounds:04/04; Move:04; Armored Move:04; Initiative:04; 
++---------------------------------------------------------------------------------------+
+Attacks:03; Weapon Skill:04; Bow Skill:00; Strength:04; Toughness:C;
++---------------------------------------------------------------------------------------+
 
 
 
 
 
-5.WEREBEAR
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+WereBears
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Good
++---------------------------------------------------------------------------------------+
 Werecreatures are humans with the abiltiy to attain animal or quasi-bestial forms.
 Werecreatures can change shape at will once per turn.
 Werebears are reasonably friendly, if a little bad tempered.
 They **HATE** Orcs and Goblins.
 Werebears are subject to Frenzy.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+WereBear
++=======================================================================================+
+Wounds:04/04; Move:07; Armored Move:07; Initiative:06; 
++---------------------------------------------------------------------------------------+
+Attacks:03; Weapon Skill:06; Bow Skill:00; Strength:04; Toughness:D;
++---------------------------------------------------------------------------------------+
 
 
 
@@ -1501,18 +1610,24 @@ Werebears are subject to Frenzy.
 
 
 
-
-
-
-UNDEAD
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Undead
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
 Undead creatures have no real living form but exist as disembodied wills.
 Often only the smallest part of the life force remains and the undead creature is nothing more than a mindless automaton.
 Undead are immune to all Psychological and Morale reactions, so they need never test against Fear or other mental effects.
++---------------------------------------------------------------------------------------+
 
 
 
 
-1.SKELETONS
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Skeletons
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
 Undead creatures have no real living form but exist as disembodied wills.
 Often only the smallest part of the life force remains and the undead creature is nothing more than a mindless automaton.
 Undead are immune to all Psychological and Morale reactions, so they need never test against Fear or other mental effects.
@@ -1520,15 +1635,26 @@ Skeletons cause Fear in all living creatures within 6in.
 They cause Terror in human units they are fighting.
 Must be controlled by a friendly Wizard appointed as a Necromancer or Summoner for the purpose or an Undead Champion, a powerful undead, for instance a Liche Lord.
 Controllers must remain within 12in of the unit, and if he dies or leaves his area of command the unit is instantly destroyed.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Skeleton
++=======================================================================================+
+Wounds:01/01; Move:05; Armored Move:05; Initiative:02; 
++---------------------------------------------------------------------------------------+
+Attacks:01; Weapon Skill:02; Bow Skill:02; Strength:01; Toughness:B;
++---------------------------------------------------------------------------------------+
 
 
 
 
 
 
-
-
-2.ZOMBIE
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Zombies
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
 Undead creatures have no real living form but exist as disembodied wills.
 Often only the smallest part of the life force remains and the undead creature is nothing more than a mindless automaton.
 Undead are immune to all Psychological and Morale reactions, so they need never test against Fear or other mental effects.
@@ -1536,10 +1662,25 @@ Zombies cause **Fear** in all living creatures they attack.
 Must be controlled by a friendly Wizard appointed as a Necromancer or Summoner for the purpose or an Undead Champion, a powerful undead, for instance a Liche Lord.
 Controllers must remain within 12in of the unit, and if he dies or leaves his area of command the unit is instantly destroyed.
 They are subject to **Stupidity**.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Zombie
++=======================================================================================+
+Wounds:01/01; Move:04; Armored Move:04; Initiative:01; 
++---------------------------------------------------------------------------------------+
+Attacks:01; Weapon Skill:02; Bow Skill:00; Strength:01; Toughness:B;
++---------------------------------------------------------------------------------------+
 
 
 
-3.LICHE
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Liches
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
 Undead creatures have no real living form but exist as disembodied wills.
 Often only the smallest part of the life force remains and the undead creature is nothing more than a mindless automaton.
 Undead are immune to all Psychological and Morale reactions, so they need never test against Fear or other mental effects.
@@ -1549,57 +1690,155 @@ They are usually found singly and may opperate as Undead Champions
 Liche are immune to magic and may cast spells as normal Wizards.
 In combat hits from a Liche cause paralysis against living creatures -save as for Poison.
 Liche are often found as evil army leaders.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Liche
++=======================================================================================+
+Wounds:04/04; Move:05; Armored Move:05; Initiative:05; 
++---------------------------------------------------------------------------------------+
+Attacks:02; Weapon Skill:09; Bow Skill:00; Strength:04; Toughness:E;
++---------------------------------------------------------------------------------------+
 
 
 
 
-4.GHOST
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Ghosts
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
 Ghosts are not normally found fighting on behalf of any side, but may be encountered independently.
 Being etherial they are immune to non-enchanted weapons and magic.
 The sight of a Ghost causes **Fear** in living creatures.
 In combat each hit caused by the Ghost requires the victim to save against **Terror** or die.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Ghost
++=======================================================================================+
+Wounds:03/03; Move:05; Armored Move:05; Initiative:03; 
++---------------------------------------------------------------------------------------+
+Attacks:02; Weapon Skill:02; Bow Skill:00; Strength:04; Toughness:D;
++---------------------------------------------------------------------------------------+
 
 
 
-5.GHOUL
+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Ghouls
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
 Ghouls are deranged former humans in undead form - they feed off corpses and consequently often live near burial grounds.
 Hits from Ghouls are **Poisoned**.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Ghoul
++=======================================================================================+
+Wounds:03/03; Move:05; Armored Move:05; Initiative:03; 
++---------------------------------------------------------------------------------------+
+Attacks:02; Weapon Skill:02; Bow Skill:00; Strength:04; Toughness:D;
++---------------------------------------------------------------------------------------+
 
 
 
-6.WRAITH
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Wraiths
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
 A Wraith is an undead spirit such as haunt dark and dismal underground tombs.
 They are dispersed in daylight, becoming utterly powerless.
 Each hit from a Wraith reduces the victim's strength by 1 level.
 Characters reduced to zero levels are killed.
 Wraiths are immune to non-enchanted weaponry.
 They cause **Fear** within all living creatures.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Wraith
++=======================================================================================+
+Wounds:01/01; Move:04; Armored Move:04; Initiative:01; 
++---------------------------------------------------------------------------------------+
+Attacks:01; Weapon Skill:01; Bow Skill:00; Strength:02; Toughness:C;
++---------------------------------------------------------------------------------------+
 
 
-7.WIGHT
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Wights
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
 A Wight is a very powerful Wraith and is also immune to normal weapons and magic.
 Hits cause reduction of Strength Grade, as for Wraiths, they also disperse in sunlight.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Wights
++=======================================================================================+
+Wounds:02/02; Move:04; Armored Move:04; Initiative:01; 
++---------------------------------------------------------------------------------------+
+Attacks:02; Weapon Skill:02; Bow Skill:00; Strength:03; Toughness:C;
++---------------------------------------------------------------------------------------+
 
 
 
 
-8.MUMMY
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Mummys
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
 A Mummy is the animated remains of a powerful human - rather like a powerful and well preserved Zombie.
-Mummies cause **Fear** within 10" and **Terror** against combat opponents.
+Mummies cause **Fear** within 10in. and **Terror** against combat opponents.
 Mummies are immune to normal weapons and non-fire based magic.
 Fire causes normal damage however.
++---------------------------------------------------------------------------------------+
+
++=======================================================================================+
+Mummy
++=======================================================================================+
+Wounds:03/03; Move:03; Armored Move:03; Initiative:01; 
++---------------------------------------------------------------------------------------+
+Attacks:02; Weapon Skill:02; Bow Skill:00; Strength:04; Toughness:C;
++---------------------------------------------------------------------------------------+
 
 
 
-9.SPECTRE
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Spectres
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Alignment: Evil
++---------------------------------------------------------------------------------------+
 Spectres are the pure spirit remains of long dead men.
 They have the power to cause **Fear** within 15" and **Terror** within 5".
 They are immune to normal weapons and magic.
 Hits from Spectres cause **Paralysis**, which means the victims must save as for poison.
 Failure to save results in the victim becoming rigid and helpless.
 A Cure Light Wounds spell will cure this condition.
++---------------------------------------------------------------------------------------+
 
-
++=======================================================================================+
+Spectre
++=======================================================================================+
+Wounds:01/01; Move:04; Armored Move:04; Initiative:00; 
++---------------------------------------------------------------------------------------+
+Attacks:00; Weapon Skill:00; Bow Skill:00; Strength:01; Toughness:E;
++---------------------------------------------------------------------------------------+
 
 
 
